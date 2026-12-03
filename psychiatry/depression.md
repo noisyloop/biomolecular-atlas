@@ -16,3 +16,6 @@ Distinguish clinical diagnosis from broad self-reported depression phenotypes. C
 - [Wray et al. 2018](https://doi.org/10.1038/s41588-018-0090-3)
 - [Border et al. 2019](https://doi.org/10.1176/appi.ajp.2018.18070881)
 - [CPIC 2023](https://doi.org/10.1002/cpt.2903)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/depression.md) for disease-specific treatment roles, molecular targets and evidence limitations.
