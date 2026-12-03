@@ -83,3 +83,19 @@ All eight psychiatric medication inventories are now linked from their disease c
 ## Repository-wide medication inventory status
 
 All 34 disease chapters now have linked initial medication catalogs (8 psychiatric, 21 autoimmune/immune-mediated, 5 neurological). No catalog has completed individual regulatory label and claim-level guideline reconciliation. Next: normalized individual medication records, safety, identifiers and centralized registry.
+
+## Integration batches 31–44: first delivery
+
+388 distinct literal medication mentions indexed from all 34 catalogs; not normalized ingredients. Selected gene reconciliation added 55 candidates. Individual profiles, identifier audits, variant normalization, PGx claim validation and actual graph remain pending.
+
+- [adverse-effects/README.md](adverse-effects/README.md)
+- [biomarkers/README.md](biomarkers/README.md)
+- [evidence/RELATIONSHIPS.md](evidence/RELATIONSHIPS.md)
+- [evidence/VALIDATION.md](evidence/VALIDATION.md)
+- [interactions/README.md](interactions/README.md)
+- [medications/PROFILE_STANDARD.md](medications/PROFILE_STANDARD.md)
+- [medications/REGISTRY.md](medications/REGISTRY.md)
+- [medications/mentions-a.md](medications/mentions-a.md)
+- [medications/mentions-b.md](medications/mentions-b.md)
+- [proteins/REGISTRY.md](proteins/REGISTRY.md)
+- [transcripts/REGISTRY.md](transcripts/REGISTRY.md)
