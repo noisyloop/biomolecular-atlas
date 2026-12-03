@@ -15,3 +15,6 @@ For evidence extraction, distinguish susceptibility variants, autoantigens, biom
 - [Disease overview or classification source](https://www.niddk.nih.gov/health-information/endocrine-diseases/hashimotos-disease)
 - [GWAS Catalog](https://www.ebi.ac.uk/gwas/)
 - [DailyMed](https://dailymed.nlm.nih.gov/)
+
+## Medication inventory
+See the [expanded medication catalog](../../pharmacology/disease-catalogs/hashimoto-thyroiditis.md) for treatment roles, molecular mechanisms and verification limitations.
