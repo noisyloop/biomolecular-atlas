@@ -10,3 +10,6 @@ Record variant class, inheritance, phenotype and claim-specific evidence. Introd
 - [NIH overview](https://www.nia.nih.gov/health/alzheimers-and-dementia)
 - [GeneReviews](https://www.ncbi.nlm.nih.gov/books/NBK1116/)
 - [ClinGen](https://clinicalgenome.org/)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/alzheimer-disease.md) for treatment roles and molecular mechanisms; verification pending.
