@@ -8,12 +8,12 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 165 |
+| Markdown documents | 189 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
 | Pharmacology | 7 chapters |
-| Gene registry | 235 genes |
+| Gene registry | 289 genes |
 | Individual gene profiles | 19 starter profiles |
 | Registry-only genes | 215 |
 | Research batches | 1–30 initial content delivered |
@@ -340,3 +340,20 @@ All 34 disease chapters now have linked initial medication catalogs (8 psychiatr
 - [medications/tacrolimus.md](medications/tacrolimus.md)
 - [medications/thioguanine.md](medications/thioguanine.md)
 - [medications/warfarin.md](medications/warfarin.md)
+
+## Batches 45–46: metabolic and cardiovascular starter delivery
+
+189 Markdown documents; 46 disease chapters and medication catalogs; 530 distinct literal medication mentions; 289 gene candidates counted from registry rows. Twelve new disease chapters and catalogs added. These are initial inventories, not exhaustive or independently label-audited. Earlier integration tasks remain open.
+
+- [cardiovascular/aortic-aneurysm.md](cardiovascular/aortic-aneurysm.md) — [medication catalog](pharmacology/disease-catalogs/aortic-aneurysm.md)
+- [cardiovascular/atrial-fibrillation.md](cardiovascular/atrial-fibrillation.md) — [medication catalog](pharmacology/disease-catalogs/atrial-fibrillation.md)
+- [cardiovascular/cardiomyopathy.md](cardiovascular/cardiomyopathy.md) — [medication catalog](pharmacology/disease-catalogs/cardiomyopathy.md)
+- [cardiovascular/coronary-artery-disease.md](cardiovascular/coronary-artery-disease.md) — [medication catalog](pharmacology/disease-catalogs/coronary-artery-disease.md)
+- [cardiovascular/hypertension.md](cardiovascular/hypertension.md) — [medication catalog](pharmacology/disease-catalogs/hypertension.md)
+- [cardiovascular/long-qt-syndrome.md](cardiovascular/long-qt-syndrome.md) — [medication catalog](pharmacology/disease-catalogs/long-qt-syndrome.md)
+- [metabolic/familial-hypercholesterolemia.md](metabolic/familial-hypercholesterolemia.md) — [medication catalog](pharmacology/disease-catalogs/familial-hypercholesterolemia.md)
+- [metabolic/metabolic-syndrome.md](metabolic/metabolic-syndrome.md) — [medication catalog](pharmacology/disease-catalogs/metabolic-syndrome.md)
+- [metabolic/mitochondrial-disorders.md](metabolic/mitochondrial-disorders.md) — [medication catalog](pharmacology/disease-catalogs/mitochondrial-disorders.md)
+- [metabolic/obesity.md](metabolic/obesity.md) — [medication catalog](pharmacology/disease-catalogs/obesity.md)
+- [metabolic/phenylketonuria.md](metabolic/phenylketonuria.md) — [medication catalog](pharmacology/disease-catalogs/phenylketonuria.md)
+- [metabolic/type-2-diabetes.md](metabolic/type-2-diabetes.md) — [medication catalog](pharmacology/disease-catalogs/type-2-diabetes.md)
