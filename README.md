@@ -24,3 +24,39 @@ Markdown is the canonical format. Consistent headings, tables and identifiers wi
 This is educational research, not a diagnostic or prescribing tool. Do not upload personal genomic or medical records to this public repository.
 
 See [LICENSE](LICENSE) for repository licensing; external datasets retain their own terms.
+
+## Expanded chapters
+
+### foundations
+
+- [genetic-code ](foundations/genetic-code.md)
+- [gene-expression ](foundations/gene-expression.md)
+- [brain-biology ](foundations/brain-biology.md)
+
+### pathways
+
+- [neurotransmitters ](pathways/neurotransmitters.md)
+- [dopamine ](pathways/dopamine.md)
+- [serotonin ](pathways/serotonin.md)
+- [glutamate-gaba ](pathways/glutamate-gaba.md)
+
+### psychiatry
+
+- [bipolar-disorder ](psychiatry/bipolar-disorder.md)
+- [depression ](psychiatry/depression.md)
+
+### pharmacology
+
+- [antipsychotics ](pharmacology/antipsychotics.md)
+- [antidepressants ](pharmacology/antidepressants.md)
+
+### genes
+
+- [comt ](genes/comt.md)
+- [drd2 ](genes/drd2.md)
+- [slc6a4 ](genes/slc6a4.md)
+- [cyp2c19 ](genes/cyp2c19.md)
+- [bdnf ](genes/bdnf.md)
+- [cacna1c ](genes/cacna1c.md)
+- [grin2a ](genes/grin2a.md)
+
