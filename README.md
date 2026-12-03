@@ -2,21 +2,21 @@
 
 A structured, evidence-based biomedical knowledge base integrating genomics, transcriptomics, proteomics, biological pathways, disease mechanisms and pharmacogenomics.
 
-**Current focus:** psychiatric and neurodevelopmental research. Autoimmune research is a future module.
+**Current focus:** psychiatric, neurodevelopmental and autoimmune/immune-mediated research.
 
 ## Project status
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 56 |
+| Markdown documents | 87 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
 | Pharmacology | 6 chapters |
-| Gene registry | 86 genes |
+| Gene registry | 162 genes |
 | Individual gene profiles | 19 starter profiles |
-| Registry-only genes | 67 |
-| Research batches | 1–16 initial content delivered |
+| Registry-only genes | 143 |
+| Research batches | 1–30 initial content delivered |
 | Scientific validation | In progress |
 
 Counts reflect the repository inventory at this update. Registry inclusion is not evidence validation.
@@ -66,7 +66,7 @@ Start with molecular biology, then learn brain signaling, disease genetics, medi
 
 ### 5. Gene atlas
 
-The [complete gene registry](genes/REGISTRY.md) accounts for 86 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
+The [complete gene registry](genes/REGISTRY.md) accounts for 162 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
 
 | Individual profile | Focus |
 |---|---|
@@ -78,7 +78,7 @@ The [complete gene registry](genes/REGISTRY.md) accounts for 86 genes across neu
 | [CACNA1C](genes/cacna1c.md) | Calcium channels |
 | [GRIN2A](genes/grin2a.md) | NMDA receptor |
 
-The remaining 67 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
+The remaining 143 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
 
 ## Research roadmap
 
@@ -100,7 +100,7 @@ The remaining 67 genes are registry entries awaiting individual profiles and cla
 | 15 | Computational genetics | Initial chapter(s) |
 | 16 | Cross-disorder integration and validation | Initial chapter(s) |
 
-See [ROADMAP.md](ROADMAP.md) for detailed milestones. Additional psychiatric conditions and autoimmune research remain future work.
+See [ROADMAP.md](ROADMAP.md) for detailed milestones. Additional psychiatric conditions and broader disease modules remain future work.
 
 ## Repository structure
 
@@ -118,7 +118,10 @@ biomolecular-atlas/
 ├── genes/
 ├── genomics/
 ├── omics/
-└── clinical/
+├── clinical/
+├── autoimmune/
+├── immunology/
+└── neuroimmunology/
 ```
 
 ## Research standards and limitations
@@ -172,3 +175,72 @@ Educational research only, not a diagnostic or prescribing tool. Do not upload p
 - [psychiatry/cross disorder](psychiatry/cross-disorder.md)
 
 All batches have initial coverage; comprehensive source verification, transcript accession extraction, normalized variants and automated validation remain pending.
+
+## Autoimmune and immunology module (Batches 17–30)
+
+21 disease chapters cover classical autoimmune and related immune-mediated conditions. All are initial drafts.
+
+### autoimmune/dermatological
+
+- [alopecia areata](autoimmune/dermatological/alopecia-areata.md)
+- [psoriasis](autoimmune/dermatological/psoriasis.md)
+- [vitiligo](autoimmune/dermatological/vitiligo.md)
+
+### autoimmune/endocrine
+
+- [addison disease](autoimmune/endocrine/addison-disease.md)
+- [graves disease](autoimmune/endocrine/graves-disease.md)
+- [hashimoto thyroiditis](autoimmune/endocrine/hashimoto-thyroiditis.md)
+- [type 1 diabetes](autoimmune/endocrine/type-1-diabetes.md)
+
+### autoimmune/gastrointestinal
+
+- [autoimmune hepatitis](autoimmune/gastrointestinal/autoimmune-hepatitis.md)
+- [celiac disease](autoimmune/gastrointestinal/celiac-disease.md)
+- [crohn disease](autoimmune/gastrointestinal/crohn-disease.md)
+- [ulcerative colitis](autoimmune/gastrointestinal/ulcerative-colitis.md)
+
+### autoimmune/neurological
+
+- [anti nmda receptor encephalitis](autoimmune/neurological/anti-nmda-receptor-encephalitis.md)
+- [multiple sclerosis](autoimmune/neurological/multiple-sclerosis.md)
+- [myasthenia gravis](autoimmune/neurological/myasthenia-gravis.md)
+
+### autoimmune/rheumatological
+
+- [ankylosing spondylitis](autoimmune/rheumatological/ankylosing-spondylitis.md)
+- [antiphospholipid syndrome](autoimmune/rheumatological/antiphospholipid-syndrome.md)
+- [lupus](autoimmune/rheumatological/lupus.md)
+- [psoriatic arthritis](autoimmune/rheumatological/psoriatic-arthritis.md)
+- [rheumatoid arthritis](autoimmune/rheumatological/rheumatoid-arthritis.md)
+- [sjogren disease](autoimmune/rheumatological/sjogren-disease.md)
+- [systemic sclerosis](autoimmune/rheumatological/systemic-sclerosis.md)
+
+### genomics
+
+- [autoimmune genetics](genomics/autoimmune-genetics.md)
+
+### immunology
+
+- [antibodies](immunology/antibodies.md)
+- [complement](immunology/complement.md)
+- [cytokines](immunology/cytokines.md)
+- [hla mhc](immunology/hla-mhc.md)
+- [immune system](immunology/immune-system.md)
+- [immune tolerance](immunology/immune-tolerance.md)
+
+### neuroimmunology
+
+- [psychiatric immune connections](neuroimmunology/psychiatric-immune-connections.md)
+
+### omics
+
+- [cross disease integration](omics/cross-disease-integration.md)
+
+### pharmacology
+
+- [immunotherapies](pharmacology/immunotherapies.md)
+
+## Next expansion
+
+Neurological, metabolic, cardiovascular, oncology, rare genetic and infectious disease modules are planned, alongside evidence validation.
