@@ -8,13 +8,13 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | Gene | System | Research role | Status | Identifier lookup |
 |---|---|---|---|---|
 | DRD1 | Dopamine | D1 receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DRD1) |
-| DRD3 | Dopamine | D3 receptor; cariprazine target | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DRD3) |
+| DRD3 | Dopamine | D3 receptor; cariprazine target | [Starter profile](drd3.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=DRD3) |
 | DRD4 | Dopamine | D4 receptor; historical ADHD candidate | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DRD4) |
 | DRD5 | Dopamine | D5 receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DRD5) |
 | TH | Dopamine | Tyrosine hydroxylase | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TH) |
 | DDC | Dopamine | Aromatic amino acid decarboxylase | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DDC) |
-| HTR1A | Serotonin | 5-HT1A receptor; buspirone target | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR1A) |
-| HTR2A | Serotonin | 5-HT2A receptor; drug target; no CPIC antidepressant genotype recommendation | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR2A) |
+| HTR1A | Serotonin | 5-HT1A receptor; buspirone target | [Starter profile](htr1a.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR1A) |
+| HTR2A | Serotonin | 5-HT2A receptor; drug target; no CPIC antidepressant genotype recommendation | [Starter profile](htr2a.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR2A) |
 | HTR2C | Serotonin | 5-HT2C receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR2C) |
 | TPH2 | Serotonin | Neuronal serotonin synthesis | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TPH2) |
 | GRIN1 | Glutamate | NMDA receptor obligatory subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GRIN1) |
@@ -23,17 +23,17 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | GRIA3 | Glutamate | AMPA receptor; schizophrenia rare variant research | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GRIA3) |
 | GAD1 | GABA | Glutamate decarboxylase 67 | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GAD1) |
 | GAD2 | GABA | Glutamate decarboxylase 65 | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GAD2) |
-| GABRA1 | GABA | GABA-A alpha1 subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GABRA1) |
+| GABRA1 | GABA | GABA-A alpha1 subunit | [Starter profile](gabra1.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=GABRA1) |
 | GABBR1 | GABA | GABA-B receptor subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GABBR1) |
 | FKBP5 | Stress | Glucocorticoid receptor regulation | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FKBP5) |
 | NR3C1 | Stress | Glucocorticoid receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=NR3C1) |
 | CRHR1 | Stress | Corticotropin releasing hormone receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CRHR1) |
-| CYP2D6 | Metabolism | Drug-specific pharmacogenomics; atomoxetine | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP2D6) |
-| CYP2B6 | Metabolism | Drug-specific pharmacogenomics; sertraline | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP2B6) |
-| CYP1A2 | Metabolism | Drug metabolism; environmental induction | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP1A2) |
-| CYP3A4 | Metabolism | Drug metabolism; interactions | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP3A4) |
-| HLA-A | Safety | HLA-A*31:01 carbamazepine safety | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-A) |
-| HLA-B | Safety | HLA-B*15:02 carbamazepine/oxcarbazepine safety | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-B) |
+| CYP2D6 | Metabolism | Drug-specific pharmacogenomics; atomoxetine | [Starter profile](cyp2d6.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP2D6) |
+| CYP2B6 | Metabolism | Drug-specific pharmacogenomics; sertraline | [Starter profile](cyp2b6.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP2B6) |
+| CYP1A2 | Metabolism | Drug metabolism; environmental induction | [Starter profile](cyp1a2.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP1A2) |
+| CYP3A4 | Metabolism | Drug metabolism; interactions | [Starter profile](cyp3a4.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP3A4) |
+| HLA-A | Safety | HLA-A*31:01 carbamazepine safety | [Starter profile](hla-a.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-A) |
+| HLA-B | Safety | HLA-B*15:02 carbamazepine/oxcarbazepine safety | [Starter profile](hla-b.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-B) |
 | ANK3 | Signaling | Membrane scaffold; bipolar GWAS | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ANK3) |
 | AKAP11 | Signaling | PKA scaffold; rare variant research | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=AKAP11) |
 | GSK3B | Signaling | Kinase; lithium mechanism research | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GSK3B) |
@@ -49,8 +49,8 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | MTHFR | One-carbon metabolism | Folate metabolism; common variants not psychiatric diagnostic markers | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTHFR) |
 | MTR | One-carbon metabolism | Methionine synthase | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTR) |
 | MTRR | One-carbon metabolism | Methionine synthase reductase | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTRR) |
-| SLC6A3 | Additional disorder candidates | DAT; stimulant target | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC6A3) |
-| SLC6A2 | Additional disorder candidates | NET; atomoxetine target | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC6A2) |
+| SLC6A3 | Additional disorder candidates | DAT; stimulant target | [Starter profile](slc6a3.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC6A3) |
+| SLC6A2 | Additional disorder candidates | NET; atomoxetine target | [Starter profile](slc6a2.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC6A2) |
 | ADRA2A | Additional disorder candidates | Guanfacine target | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ADRA2A) |
 | WDR6 | Additional disorder candidates | OCD prioritized candidate | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=WDR6) |
 | DALRD3 | Additional disorder candidates | OCD prioritized candidate | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DALRD3) |
@@ -89,6 +89,11 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | CHRNA7 | Other earlier candidates | Nicotinic receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CHRNA7) |
 | CHRM1 | Other earlier candidates | Muscarinic receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CHRM1) |
 | HTR3A | Other earlier candidates | Serotonin ion channel subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR3A) |
+
+| CES1 | Drug metabolism | Methylphenidate hydrolysis | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CES1) |
+| MTOR | Signaling | Growth and translation | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTOR) |
+| CACNA2D1 | Calcium channel | Pregabalin binding auxiliary subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CACNA2D1) |
+| CACNA2D2 | Calcium channel | Pregabalin binding auxiliary subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CACNA2D2) |
 
 ## Advanced: evidence and prioritization
 Prioritize actionable drug-gene pairs using CPIC, then disorder-specific primary studies, then pathway-only entries. Do not assign an evidence grade without a claim-specific source. HLA alleles are not separate gene symbols. Registry roles are preliminary annotations, not verified variant-level findings. For each future profile record HGNC ID, NCBI Gene ID, versioned transcripts, UniProt accession, variant nomenclature and study-specific evidence.
