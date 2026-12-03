@@ -1,0 +1,29 @@
+# Research roadmap
+
+- [x] Markdown-first foundation and initial gene–drug example
+- [ ] Genetic terminology, variant nomenclature and inheritance
+- [ ] Schizophrenia: common and rare variants, synaptic biology, antipsychotic targets
+- [ ] Depression: polygenic architecture, antidepressant mechanisms and pharmacogenomics
+- [ ] Bipolar disorder, anxiety, PTSD, OCD, ADHD and autism
+- [ ] Transcriptomics: mRNA, splicing, noncoding RNA, brain and cell-specific expression
+- [ ] Proteomics, receptors, enzymes, transporters and neurotransmitter pathways
+- [ ] Epigenomics, metabolites, environmental factors and developmental biology
+- [ ] Clinical evidence, adverse effects, biomarkers and negative findings
+- [ ] Cross-disorder synthesis and evidence validation
+- [ ] Python schema validation and CSV/JSON export
+- [ ] Autoimmune research as a separate module after psychiatric foundations
+
+## Resource registry
+| Resource | Purpose |
+|---|---|
+| [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/) | Gene identifiers |
+| [dbSNP](https://www.ncbi.nlm.nih.gov/snp/) | Variant identifiers |
+| [ClinVar](https://www.ncbi.nlm.nih.gov/clinvar/) | Clinical variant interpretations |
+| [GWAS Catalog](https://www.ebi.ac.uk/gwas/) | Trait associations |
+| [PsychENCODE](https://psychencode.org/) | Brain molecular data |
+| [GTEx](https://gtexportal.org/) | Tissue expression |
+| [UniProt](https://www.uniprot.org/) | Proteins |
+| [Reactome](https://reactome.org/) | Pathways |
+| [CPIC](https://cpicpgx.org/) | Gene-drug guidelines |
+| [PharmVar](https://www.pharmvar.org/) | Pharmacogene alleles |
+| [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Literature |
