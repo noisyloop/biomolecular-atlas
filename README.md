@@ -8,7 +8,7 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 94 |
+| Markdown documents | 101 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
@@ -258,4 +258,14 @@ Neurological initial chapters are delivered; metabolic, cardiovascular, oncology
 
 - [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
 - [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
-- All 33 other existing disease chapters require comprehensive medication catalogs; future chapters must include catalog coverage and explicit verification status.
+- All eight psychiatric and neurodevelopmental catalogs now have expanded initial inventories. The 26 autoimmune and neurological catalogs remain pending; future chapters require explicit verification status.
+
+### Psychiatric medication catalogs
+
+- [schizophrenia](pharmacology/disease-catalogs/schizophrenia.md)
+- [depression](pharmacology/disease-catalogs/depression.md)
+- [adhd](pharmacology/disease-catalogs/adhd.md)
+- [ocd](pharmacology/disease-catalogs/ocd.md)
+- [ptsd](pharmacology/disease-catalogs/ptsd.md)
+- [anxiety](pharmacology/disease-catalogs/anxiety.md)
+- [autism](pharmacology/disease-catalogs/autism.md)
