@@ -28,7 +28,7 @@ def main():
 
     genes = md_table_rows(ROOT / "genes/REGISTRY.md", "Gene")
     gene_dups = [s for s, c in collections.Counter(r[0] for r in genes).items() if c > 1]
-    profiles = sorted(p.stem for p in (ROOT / "genes").glob("*.md") if p.stem != "REGISTRY")
+    profiles = sorted(p.stem for p in (ROOT / "genes").glob("*.md") if p.stem.islower())
     meds = md_table_rows(ROOT / "medications/REGISTRY.md", "Source mention")
     med_profiles = sorted(p.stem for p in (ROOT / "medications").glob("*.md")
                           if p.stem not in {"REGISTRY", "PROFILE_STANDARD", "mentions-a", "mentions-b"})
