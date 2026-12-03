@@ -8,3 +8,6 @@ TNF and IL-17 inhibition are therapeutic approaches; distinguish axial from peri
 ## References
 - [NIAMS](https://www.niams.nih.gov/health-topics/ankylosing-spondylitis)
 - [GWAS Catalog](https://www.ebi.ac.uk/gwas/)
+
+## Medication inventory
+See the [expanded medication catalog](../../pharmacology/disease-catalogs/ankylosing-spondylitis.md) for treatment roles and molecular mechanisms; verification pending.
