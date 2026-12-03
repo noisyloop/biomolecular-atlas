@@ -99,3 +99,25 @@ All 34 disease chapters now have linked initial medication catalogs (8 psychiatr
 - [medications/mentions-b.md](medications/mentions-b.md)
 - [proteins/REGISTRY.md](proteins/REGISTRY.md)
 - [transcripts/REGISTRY.md](transcripts/REGISTRY.md)
+
+## Integration: populated priority records
+
+165 Markdown documents; 29 gene profiles; 12 medication profiles; 18 source-checked PGx pair records (coverage or exposure, not full recommendations). 11 variant candidates, 10 interaction candidates, 10 biomarker candidates, 9 safety candidates. Remaining identifier and label audits, full registry normalization and transcript/protein reconciliation pending.
+
+- [pharmacogenomics/clinical-pairs.md](pharmacogenomics/clinical-pairs.md)
+- [genomics/pgx-variant-candidates.md](genomics/pgx-variant-candidates.md)
+- [interactions/priority-pairs.md](interactions/priority-pairs.md)
+- [biomarkers/priority-records.md](biomarkers/priority-records.md)
+- [adverse-effects/priority-records.md](adverse-effects/priority-records.md)
+- [medications/aripiprazole.md](medications/aripiprazole.md)
+- [medications/atomoxetine.md](medications/atomoxetine.md)
+- [medications/azathioprine.md](medications/azathioprine.md)
+- [medications/carbamazepine.md](medications/carbamazepine.md)
+- [medications/lamotrigine.md](medications/lamotrigine.md)
+- [medications/lithium.md](medications/lithium.md)
+- [medications/mercaptopurine.md](medications/mercaptopurine.md)
+- [medications/phenytoin.md](medications/phenytoin.md)
+- [medications/sertraline.md](medications/sertraline.md)
+- [medications/tacrolimus.md](medications/tacrolimus.md)
+- [medications/thioguanine.md](medications/thioguanine.md)
+- [medications/warfarin.md](medications/warfarin.md)
