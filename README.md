@@ -8,7 +8,7 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 92 |
+| Markdown documents | 94 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
@@ -253,3 +253,9 @@ Neurological initial chapters are delivered; metabolic, cardiovascular, oncology
 - [epilepsy](neurology/epilepsy.md)
 - [huntington disease](neurology/huntington-disease.md)
 - [parkinson disease](neurology/parkinson-disease.md)
+
+## Disease medication coverage
+
+- [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
+- [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
+- All 33 other existing disease chapters require comprehensive medication catalogs; future chapters must include catalog coverage and explicit verification status.
