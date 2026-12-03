@@ -11,6 +11,12 @@ Learn how DNA, RNA, proteins, biological pathways, psychiatric disorders and med
 3. [Research methodology and evidence](METHODOLOGY.md)
 4. [Research roadmap and database registry](ROADMAP.md)
 
+## Further reading
+
+- [DNA, RNA and proteins](foundations/dna-rna-proteins.md)
+- [Inheritance and genetic variants](foundations/inheritance-and-variants.md)
+- [Schizophrenia: genetics and molecular biology](psychiatry/schizophrenia.md)
+
 ## Approach
 
 Markdown is the canonical format. Consistent headings, tables and identifiers will support future Python exports to CSV, JSON and databases. Psychiatry is the initial focus; autoimmune research is deferred.
