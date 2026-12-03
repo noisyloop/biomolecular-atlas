@@ -1,8 +1,9 @@
 # Research roadmap
 
 - [x] Markdown-first foundation and initial gene–drug example
-- [ ] Genetic terminology, variant nomenclature and inheritance
-- [ ] Schizophrenia: common and rare variants, synaptic biology, antipsychotic targets
+- [x] Introductory genetic terminology, variant nomenclature and inheritance
+- [x] Initial schizophrenia chapter: common and rare variants, synaptic biology, antipsychotic targets
+- [ ] Schizophrenia: detailed variant extraction and updated evidence review
 - [ ] Depression: polygenic architecture, antidepressant mechanisms and pharmacogenomics
 - [ ] Bipolar disorder, anxiety, PTSD, OCD, ADHD and autism
 - [ ] Transcriptomics: mRNA, splicing, noncoding RNA, brain and cell-specific expression
