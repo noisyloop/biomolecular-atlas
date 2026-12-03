@@ -65,7 +65,7 @@ Initial coverage delivered: immune fundamentals, innate/adaptive immunity, HLA, 
 
 ## Next disease modules
 
-- [ ] Neurological: Alzheimer, Parkinson, ALS, epilepsy, Huntington
+- [x] Neurological: Alzheimer, Parkinson, ALS, epilepsy, Huntington (initial drafts)
 - [ ] Metabolic
 - [ ] Cardiovascular
 - [ ] Oncology
