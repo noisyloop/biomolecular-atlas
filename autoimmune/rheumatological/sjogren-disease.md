@@ -4,7 +4,7 @@
 Systemic autoimmune disease often affecting tear and saliva production.
 
 ## Intermediate: molecular relationships
-IRF5, STAT4 (susceptibility); TROVE2 and SSB (autoantigens).
+IRF5, STAT4 (susceptibility); RO60 (previous symbol TROVE2; Ro60/SSA antigen) and SSB (autoantigens).
 
 ## Advanced: clinical and research context
 Anti-SSA, ocular testing and salivary gland findings support classification; systemic involvement varies.

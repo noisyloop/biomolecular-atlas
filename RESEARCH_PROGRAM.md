@@ -20,3 +20,15 @@ Identity reconciliation precedes verified edges; source collection and candidate
 
 ## Definition of done
 Every record has stable local ID, source accession, source version/date, relationship type, scope, review status and explicit missing fields. Clinical claims require exact indication, jurisdiction and source locator. Conflicts are retained. README and ROADMAP reflect actual completed gates, not planned counts.
+
+## Gate status (2026-12-03)
+| Batch | Status | Evidence |
+|---|---|---|
+| 63 | Automated RxNorm pass complete; manual curation of unmatched mentions open | [medications/NORMALIZATION.md](medications/NORMALIZATION.md) |
+| 65 | Identity gate met for all 371 registry genes (HGNC, NCBI, Ensembl, UniProt agree; 7 flags documented) | [genes/IDENTITY_AUDIT.md](genes/IDENTITY_AUDIT.md) |
+| 66 | MANE Select pairs recorded for 369 genes; non-MANE isoforms open | [transcripts/MANE_SELECT.md](transcripts/MANE_SELECT.md) |
+| 67 | Canonical reviewed UniProt accessions for 370 genes; isoforms open | [proteins/UNIPROT.md](proteins/UNIPROT.md) |
+| 74 | Automated audit in place: links, split tables, duplicates, counts | [evidence/consistency-audit.md](evidence/consistency-audit.md) |
+| 64, 68–73 | Not started in this pass | NA |
+
+All automated checks are reproducible with the stdlib-only scripts in [tools/](tools/README.md).
