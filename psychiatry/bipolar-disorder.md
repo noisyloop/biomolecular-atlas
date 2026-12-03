@@ -15,3 +15,6 @@ Distinguish bipolar I and II, ancestry, ascertainment and psychosis status. Fine
 - [Mullins et al. 2021](https://doi.org/10.1038/s41588-021-00857-4)
 - [Palmer et al. 2022, bipolar exome study](https://doi.org/10.1038/s41588-022-01034-x)
 - [CPIC carbamazepine guideline](https://doi.org/10.1002/cpt.1004)
+
+## Medication inventory
+See the [expanded phase-specific medication catalog](../pharmacology/disease-catalogs/bipolar-disorder.md) for core, adjunctive and later-line agents. Approval and guideline status are distinct.
