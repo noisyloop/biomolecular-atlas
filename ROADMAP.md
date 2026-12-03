@@ -58,3 +58,16 @@ Initial chapters delivered for pharmacology, pharmacogenomics, transcriptomics, 
 - [ ] Remaining registry profiles where justified
 - [ ] Python parser and validation
 - [ ] Additional psychiatric disorders and autoimmune module
+
+## Batches 17–30
+
+Initial coverage delivered: immune fundamentals, innate/adaptive immunity, HLA, cytokines, antibodies/tolerance, neurological, endocrine, rheumatological, gastrointestinal and dermatological diseases, immunotherapies, autoimmune genetics, neuroimmunology and cross-disease integration. 21 disease chapters; 162 registry genes total. Claim-level validation remains pending.
+
+## Next disease modules
+
+- [ ] Neurological: Alzheimer, Parkinson, ALS, epilepsy, Huntington
+- [ ] Metabolic
+- [ ] Cardiovascular
+- [ ] Oncology
+- [ ] Rare genetic diseases
+- [ ] Infectious diseases
