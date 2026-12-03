@@ -25,7 +25,7 @@ Every disease chapter must link to a disease-specific medication inventory. Cove
 Separate combinations, formulations, age groups and indications where they differ. Include negative recommendations and historical agents in separate sections. Never infer efficacy from molecular target. For diseases without approved disease-modifying therapy, explicitly record that distinction. Avoid dosing advice.
 
 ## Coverage tracking
-All 34 existing disease chapters require catalog review. Bipolar has an expanded initial inventory; exact label verification is pending. The seven other psychiatric catalogs now have expanded initial inventories; 26 autoimmune and neurological catalogs remain pending. A catalog is complete only after reconciliation against specified guidelines and regulatory labels.
+All 34 existing disease chapters require catalog review. Bipolar has an expanded initial inventory; exact label verification is pending. The seven other psychiatric catalogs now have expanded initial inventories; 26 autoimmune and neurological catalogs now have expanded initial inventories. A catalog is complete only after reconciliation against specified guidelines and regulatory labels.
 
 ## Sources
 - [DailyMed](https://dailymed.nlm.nih.gov/)
@@ -34,3 +34,7 @@ All 34 existing disease chapters require catalog review. Bipolar has an expanded
 - [CPIC](https://cpicpgx.org/guidelines/)
 
 All eight psychiatric medication inventories are now linked from their disease chapters; individual label audits and normalized drug records remain pending.
+
+## Repository-wide medication inventory status
+
+All 34 disease chapters now have linked initial medication catalogs (8 psychiatric, 21 autoimmune/immune-mediated, 5 neurological). No catalog has completed individual regulatory label and claim-level guideline reconciliation. Next: normalized individual medication records, safety, identifiers and centralized registry.
