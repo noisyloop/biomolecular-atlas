@@ -190,6 +190,62 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | KCNQ2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNQ2) |
 | HTT | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTT) |
 
+| FCGRT | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FCGRT) |
+| S1PR1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR1) |
+| S1PR3 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR3) |
+| S1PR4 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR4) |
+| S1PR5 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR5) |
+| DHODH | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DHODH) |
+| SV2A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SV2A) |
+| CHRM4 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CHRM4) |
+| UGT1A4 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=UGT1A4) |
+| VKORC1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=VKORC1) |
+| G6PD | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=G6PD) |
+| NR3C2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=NR3C2) |
+| INSR | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=INSR) |
+| IGF1R | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IGF1R) |
+| ITGA4 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ITGA4) |
+| ITGB7 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ITGB7) |
+| ITGAL | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ITGAL) |
+| CD52 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CD52) |
+| CD3D | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CD3D) |
+| CD3E | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CD3E) |
+| CD3G | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CD3G) |
+| IL12B | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL12B) |
+| IL17F | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL17F) |
+| IL17RA | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL17RA) |
+| IL1R1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL1R1) |
+| IL1RL2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL1RL2) |
+| PDE4A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4A) |
+| PDE4B | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4B) |
+| PDE4C | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4C) |
+| PDE4D | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4D) |
+| AHR | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=AHR) |
+| VDR | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=VDR) |
+| ADORA2A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ADORA2A) |
+| ADRA1A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ADRA1A) |
+| ADRA1B | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ADRA1B) |
+| ADRA1D | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ADRA1D) |
+| HRH1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HRH1) |
+| MTNR1A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTNR1A) |
+| MTNR1B | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTNR1B) |
+| SLC12A2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC12A2) |
+| OXTR | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=OXTR) |
+| THRA | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=THRA) |
+| THRB | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=THRB) |
+| CYP2C9 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP2C9) |
+| ACE | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ACE) |
+| PTGS1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PTGS1) |
+| PTGS2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PTGS2) |
+| EDNRA | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=EDNRA) |
+| EDNRB | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=EDNRB) |
+| PDE5A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE5A) |
+| PTGIR | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PTGIR) |
+| GUCY1A1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GUCY1A1) |
+| GUCY1B1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GUCY1B1) |
+| ACVR2A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ACVR2A) |
+| NFE2L2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=NFE2L2) |
+
 ## Advanced: evidence and prioritization
 Prioritize actionable drug-gene pairs using CPIC, then disorder-specific primary studies, then pathway-only entries. Do not assign an evidence grade without a claim-specific source. HLA alleles are not separate gene symbols. Registry roles are preliminary annotations, not verified variant-level findings. For each future profile record HGNC ID, NCBI Gene ID, versioned transcripts, UniProt accession, variant nomenclature and study-specific evidence.
 
