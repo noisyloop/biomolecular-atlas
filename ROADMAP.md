@@ -11,7 +11,8 @@
 - [ ] Epigenomics, metabolites, environmental factors and developmental biology
 - [ ] Clinical evidence, adverse effects, biomarkers and negative findings
 - [ ] Cross-disorder synthesis and evidence validation
-- [ ] Python schema validation and CSV/JSON export
+- [x] Python identity and consistency validation ([tools/](tools/README.md)); TSV snapshots in `data/`
+- [ ] Full Markdown-to-CSV/JSON/SQLite export
 - [ ] Autoimmune research as a separate module after psychiatric foundations
 
 ## Resource registry
@@ -199,3 +200,12 @@ All 34 disease chapters now have linked initial medication catalogs (8 psychiatr
 - [Source matrix](evidence/SOURCE_MATRIX.md)
 
 Coordination documents delivered; scientific workstreams remain open. Baseline: 74 disease catalogs, 372 gene candidates, 838 medication mentions. No new molecular claims validated in this coordination update.
+
+## Batches 63, 65–67, 74: identity and consistency gates (2026-12-03)
+
+- [x] All 371 registry genes reconciled against HGNC, NCBI Gene, Ensembl and UniProt ([audit](genes/IDENTITY_AUDIT.md)); 4 outdated symbols renamed (ARNTL→BMAL1, TROVE2→RO60, IL1RL2→IL36R, TAZ→TAFAZZIN)
+- [x] MANE Select transcripts ([table](transcripts/MANE_SELECT.md)) and canonical UniProt accessions ([table](proteins/UNIPROT.md))
+- [x] Automated RxNorm pass over 838 medication mentions ([report](medications/NORMALIZATION.md))
+- [x] Consistency audit script; repaired gene registry table that rendered as broken text after six blank lines
+- [ ] Manual curation of medication classes, combinations and placeholders
+- [ ] Label-level medication evidence (batch 64), variants (68) and claim reconciliation (73)

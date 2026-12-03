@@ -1,7 +1,7 @@
 # Gene registry
 
 ## Basics
-This registry accounts for all genes in the previous additional-gene plan, earlier profiles, and selected genes introduced in Batch 7. Inclusion means research relevance, not disease causation. Each row has a stable symbol and an HGNC lookup; accession and variant verification remain pending for registry-only entries.
+This registry accounts for all genes in the previous additional-gene plan, earlier profiles, and selected genes introduced in Batch 7. Inclusion means research relevance, not disease causation. Each row has a stable symbol and an HGNC lookup. Gene identity (HGNC ID, NCBI Gene, Ensembl, MANE Select, UniProt) for every row was reconciled on 2026-12-03 in [IDENTITY_AUDIT.md](IDENTITY_AUDIT.md); four outdated symbols were renamed to current HGNC symbols. Variant and claim verification remain pending for registry-only entries.
 
 ## Intermediate: inventory
 
@@ -43,7 +43,7 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | ARC | Plasticity | Activity-regulated synaptic protein | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ARC) |
 | FOS | Plasticity | Immediate early transcription factor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FOS) |
 | CLOCK | Circadian | Circadian transcription factor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CLOCK) |
-| ARNTL | Circadian | BMAL1 circadian transcription factor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ARNTL) |
+| BMAL1 | Circadian | BMAL1 circadian transcription factor (previous symbol ARNTL) | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=BMAL1) |
 | PER1 | Circadian | Circadian feedback regulator | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PER1) |
 | PER2 | Circadian | Circadian feedback regulator | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PER2) |
 | MTHFR | One-carbon metabolism | Folate metabolism; common variants not psychiatric diagnostic markers | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTHFR) |
@@ -89,12 +89,10 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | CHRNA7 | Other earlier candidates | Nicotinic receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CHRNA7) |
 | CHRM1 | Other earlier candidates | Muscarinic receptor | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CHRM1) |
 | HTR3A | Other earlier candidates | Serotonin ion channel subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTR3A) |
-
 | CES1 | Drug metabolism | Methylphenidate hydrolysis | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CES1) |
 | MTOR | Signaling | Growth and translation | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTOR) |
 | CACNA2D1 | Calcium channel | Pregabalin binding auxiliary subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CACNA2D1) |
 | CACNA2D2 | Calcium channel | Pregabalin binding auxiliary subunit | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CACNA2D2) |
-
 | HLA-C | Antigen presentation | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-C) |
 | HLA-DRB1 | Antigen presentation | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-DRB1) |
 | HLA-DQA1 | Antigen presentation | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HLA-DQA1) |
@@ -160,7 +158,7 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | SLC30A8 | Endocrine autoantigens | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC30A8) |
 | CYP21A2 | Endocrine autoantigens | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP21A2) |
 | TREX1 | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TREX1) |
-| TROVE2 | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TROVE2) |
+| RO60 | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification (previous symbol TROVE2) | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=RO60) |
 | SSB | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SSB) |
 | TOP1 | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TOP1) |
 | CENPB | Other autoimmune research | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=CENPB) |
@@ -171,7 +169,6 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | CYP3A5 | Drug metabolism and signaling | Autoimmune module candidate; claim-specific role pending verification | [Profile](cyp3a5.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP3A5) |
 | FKBP1A | Drug metabolism and signaling | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FKBP1A) |
 | PPP3CA | Drug metabolism and signaling | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PPP3CA) |
-
 | APP | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=APP) |
 | PSEN1 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PSEN1) |
 | PSEN2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PSEN2) |
@@ -189,7 +186,6 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | SCN1A | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SCN1A) |
 | KCNQ2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNQ2) |
 | HTT | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTT) |
-
 | FCGRT | Pharmacology | Candidate target or metabolism relationship; verification pending | [Profile](fcgrt.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=FCGRT) |
 | S1PR1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR1) |
 | S1PR3 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=S1PR3) |
@@ -215,7 +211,7 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | IL17F | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL17F) |
 | IL17RA | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL17RA) |
 | IL1R1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL1R1) |
-| IL1RL2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL1RL2) |
+| IL36R | Pharmacology | Candidate target or metabolism relationship; verification pending (previous symbol IL1RL2) | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=IL36R) |
 | PDE4A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4A) |
 | PDE4B | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4B) |
 | PDE4C | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PDE4C) |
@@ -245,9 +241,7 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | GUCY1B1 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GUCY1B1) |
 | ACVR2A | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ACVR2A) |
 | NFE2L2 | Pharmacology | Candidate target or metabolism relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=NFE2L2) |
-
 | CYP4F2 | Pharmacology | Candidate molecular relationship | [Profile](cyp4f2.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP4F2) |
-
 | TCF7L2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TCF7L2) |
 | PPARG | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PPARG) |
 | KCNJ11 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNJ11) |
@@ -265,7 +259,7 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | TWNK | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TWNK) |
 | MT-TL1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MT-TL1) |
 | MT-ND1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MT-ND1) |
-| TAZ | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TAZ) |
+| TAFAZZIN | Cardiometabolic | Candidate disease or drug relationship; verification pending (previous symbol TAZ) | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TAFAZZIN) |
 | PAH | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PAH) |
 | PTS | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PTS) |
 | QDPR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=QDPR) |
@@ -301,7 +295,6 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | P2RY12 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=P2RY12) |
 | SLCO1B1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLCO1B1) |
 | ABCG2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ABCG2) |
-
 | ESR1 | Disease expansion | Candidate molecular relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ESR1) |
 | ERBB2 | Disease expansion | Candidate molecular relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ERBB2) |
 | BRCA1 | Disease expansion | Candidate molecular relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=BRCA1) |

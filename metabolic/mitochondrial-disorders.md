@@ -4,7 +4,7 @@
 Heterogeneous nuclear and mitochondrial genetic disorders affecting energy production.
 
 ## Intermediate
-Candidate genes: POLG, TWNK, MT-TL1, MT-ND1, TAZ. These represent heterogeneous susceptibility, causal or pathway relationships, not equivalent evidence.
+Candidate genes: POLG, TWNK, MT-TL1, MT-ND1, TAFAZZIN (previous symbol TAZ). These represent heterogeneous susceptibility, causal or pathway relationships, not equivalent evidence.
 
 ## Advanced
 Record phenotype, ancestry, variant classification, molecular mechanism and study-level evidence separately. No individual variant interpretation asserted.

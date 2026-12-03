@@ -8,18 +8,18 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 260 |
-| Molecular and neurological foundations | 6 chapters |
-| Biological pathways | 5 chapters |
-| Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
-| Pharmacology | 7 chapters |
-| Gene registry | 372 genes |
-| Individual gene profiles | 19 starter profiles |
-| Registry-only genes | 215 |
-| Research batches | 1–30 initial content delivered |
-| Scientific validation | In progress |
+| Markdown documents | 267 |
+| Disease medication catalogs | 74 |
+| Gene registry | 371 genes; identity reconciled with HGNC, NCBI, Ensembl and UniProt ([audit](genes/IDENTITY_AUDIT.md)) |
+| Gene profiles | 29 |
+| Transcripts | MANE Select pairs for 369 genes ([table](transcripts/MANE_SELECT.md)) |
+| Proteins | Canonical UniProt accessions for 370 genes ([table](proteins/UNIPROT.md)) |
+| Medication mentions | 838 literal strings; RxNorm pass in [NORMALIZATION.md](medications/NORMALIZATION.md) |
+| Medication profiles | 12 |
+| Research batches | 1–62 initial content; 63, 65–67 and 74 automated gates (see [RESEARCH_PROGRAM.md](RESEARCH_PROGRAM.md)) |
+| Scientific validation | Identifiers checked; disease, drug and variant claims still unvalidated |
 
-Counts reflect the repository inventory at this update. Registry inclusion is not evidence validation.
+Counts are computed by [tools/consistency_audit.py](tools/consistency_audit.py) ([latest report](evidence/consistency-audit.md)). Registry inclusion is not evidence validation.
 
 ## Learning path
 
@@ -66,7 +66,7 @@ Start with molecular biology, then learn brain signaling, disease genetics, medi
 
 ### 5. Gene atlas
 
-The [complete gene registry](genes/REGISTRY.md) accounts for 179 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
+The [complete gene registry](genes/REGISTRY.md) lists 371 genes across neurotransmission, stress regulation, medication metabolism and safety, signaling, immunity, cardiometabolic, oncology and rare-disease modules. Identifiers for every row are reconciled in the [gene identity audit](genes/IDENTITY_AUDIT.md). Selected profiles:
 
 | Individual profile | Focus |
 |---|---|
@@ -78,7 +78,7 @@ The [complete gene registry](genes/REGISTRY.md) accounts for 179 genes across ne
 | [CACNA1C](genes/cacna1c.md) | Calcium channels |
 | [GRIN2A](genes/grin2a.md) | NMDA receptor |
 
-The remaining 160 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
+All 29 profiles are linked from the registry; the remaining 342 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
 
 ## Research roadmap
 
@@ -131,7 +131,7 @@ See [METHODOLOGY.md](METHODOLOGY.md) for evidence, identifiers and reproducibili
 
 ## Data strategy
 
-Markdown is the canonical format. Use consistent headings, identifiers and tables for future Python validation and export to CSV, JSON, SQLite and knowledge graphs. No software dependencies are currently required.
+Markdown is the canonical format. Use consistent headings, identifiers and tables for future Python validation and export to CSV, JSON, SQLite and knowledge graphs. Validation scripts in [tools/](tools/README.md) use only the Python 3 standard library; dated TSV snapshots are in `data/`.
 
 ## Maintenance checklist
 
