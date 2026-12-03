@@ -8,14 +8,14 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 127 |
+| Markdown documents | 138 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
 | Pharmacology | 7 chapters |
-| Gene registry | 179 genes |
+| Gene registry | 234 genes |
 | Individual gene profiles | 19 starter profiles |
-| Registry-only genes | 160 |
+| Registry-only genes | 215 |
 | Research batches | 1–30 initial content delivered |
 | Scientific validation | In progress |
 
@@ -302,3 +302,19 @@ All 34 disease chapters now have linked initial medication catalogs (8 psychiatr
 - [epilepsy](pharmacology/disease-catalogs/epilepsy.md)
 - [huntington disease](pharmacology/disease-catalogs/huntington-disease.md)
 - [parkinson disease](pharmacology/disease-catalogs/parkinson-disease.md)
+
+## Integration batches 31–44: first delivery
+
+388 distinct literal medication mentions indexed from all 34 catalogs; not normalized ingredients. Selected gene reconciliation added 55 candidates. Individual profiles, identifier audits, variant normalization, PGx claim validation and actual graph remain pending.
+
+- [adverse-effects/README.md](adverse-effects/README.md)
+- [biomarkers/README.md](biomarkers/README.md)
+- [evidence/RELATIONSHIPS.md](evidence/RELATIONSHIPS.md)
+- [evidence/VALIDATION.md](evidence/VALIDATION.md)
+- [interactions/README.md](interactions/README.md)
+- [medications/PROFILE_STANDARD.md](medications/PROFILE_STANDARD.md)
+- [medications/REGISTRY.md](medications/REGISTRY.md)
+- [medications/mentions-a.md](medications/mentions-a.md)
+- [medications/mentions-b.md](medications/mentions-b.md)
+- [proteins/REGISTRY.md](proteins/REGISTRY.md)
+- [transcripts/REGISTRY.md](transcripts/REGISTRY.md)
