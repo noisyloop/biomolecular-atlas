@@ -15,3 +15,6 @@ The study included diverse ascertainment methods within European-ancestry cohort
 ## References
 - [Strom et al., Nature Genetics 2025](https://doi.org/10.1038/s41588-025-02189-z)
 - [NIMH OCD](https://www.nimh.nih.gov/health/topics/obsessive-compulsive-disorder-ocd)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/ocd.md) for disease-specific treatment roles, molecular targets and evidence limitations.
