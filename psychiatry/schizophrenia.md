@@ -35,3 +35,6 @@ Extract variant-level GWAS summary statistics, effect alleles, ancestry, confide
 - [Singh et al., Nature 2022](https://doi.org/10.1038/s41586-022-04556-w)
 - [Rare protein-truncating variants across populations, Nature Genetics 2023](https://doi.org/10.1038/s41588-023-01305-1)
 - [MedlinePlus schizophrenia](https://medlineplus.gov/genetics/condition/schizophrenia/)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/schizophrenia.md) for disease-specific treatment roles, molecular targets and evidence limitations.
