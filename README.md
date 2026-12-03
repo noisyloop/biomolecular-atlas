@@ -8,7 +8,7 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 257 |
+| Markdown documents | 260 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
@@ -410,3 +410,11 @@ All 34 disease chapters now have linked initial medication catalogs (8 psychiatr
 - [rare-diseases/marfan-syndrome.md](rare-diseases/marfan-syndrome.md)
 - [rare-diseases/muscular-dystrophy.md](rare-diseases/muscular-dystrophy.md)
 - [rare-diseases/sickle-cell-disease.md](rare-diseases/sickle-cell-disease.md)
+
+## Coordinated research program (63–74)
+
+- [Research program](RESEARCH_PROGRAM.md)
+- [Research queue](evidence/WORK_QUEUE.md)
+- [Source matrix](evidence/SOURCE_MATRIX.md)
+
+Coordination documents delivered; scientific workstreams remain open. Baseline: 74 disease catalogs, 372 gene candidates, 838 medication mentions. No new molecular claims validated in this coordination update.
