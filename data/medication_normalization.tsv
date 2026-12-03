@@ -1,0 +1,839 @@
+mention	catalog_count	match_level	rxcui	rxnorm_name	tty	rxnorm_version	review_status	checked
+abacavir	1	exact	190521	abacavir	IN	02-Nov-2026	source-checked	2026-12-03
+abatacept	2	exact	614391	abatacept	IN	02-Nov-2026	source-checked	2026-12-03
+abemaciclib	1	exact	1946825	abemaciclib	IN	02-Nov-2026	source-checked	2026-12-03
+abiraterone	1	exact	1100072	abiraterone	IN	02-Nov-2026	source-checked	2026-12-03
+acalabrutinib	1	exact	1986808	acalabrutinib	IN	02-Nov-2026	source-checked	2026-12-03
+acarbose	1	exact	16681	acarbose	IN	02-Nov-2026	source-checked	2026-12-03
+ace inhibitors	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+acetaminophen	3	exact	161	acetaminophen	IN	02-Nov-2026	source-checked	2026-12-03
+acetazolamide	1	exact	167	acetazolamide	IN	02-Nov-2026	source-checked	2026-12-03
+acitretin	1	exact	16818	acitretin	IN	02-Nov-2026	source-checked	2026-12-03
+acoramidis	1	exact	2698312	acoramidis	IN	02-Nov-2026	source-checked	2026-12-03
+acth	1	exact	376	corticotropin	IN	02-Nov-2026	source-checked	2026-12-03
+adagrasib	2	exact	2625882	adagrasib	IN	02-Nov-2026	source-checked	2026-12-03
+adalimumab	6	exact	327361	adalimumab	IN	02-Nov-2026	source-checked	2026-12-03
+adefovir	1	exact	16521	adefovir	IN	02-Nov-2026	source-checked	2026-12-03
+aducanumab	1	exact	2557217	aducanumab	IN	02-Nov-2026	source-checked	2026-12-03
+afatinib	1	exact	1430438	afatinib	IN	02-Nov-2026	source-checked	2026-12-03
+aficamten	1	exact	2731469	aficamten	IN	02-Nov-2026	source-checked	2026-12-03
+aflibercept	1	exact	1232150	aflibercept	IN	02-Nov-2026	source-checked	2026-12-03
+agomelatine	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+aldesleukin	1	exact	70223	aldesleukin	IN	02-Nov-2026	source-checked	2026-12-03
+alectinib	1	exact	1727455	alectinib	IN	02-Nov-2026	source-checked	2026-12-03
+alemtuzumab	1	exact	117055	alemtuzumab	IN	02-Nov-2026	source-checked	2026-12-03
+alirocumab	2	exact	1659152	alirocumab	IN	02-Nov-2026	source-checked	2026-12-03
+aliskiren	1	exact	325646	aliskiren	IN	02-Nov-2026	source-checked	2026-12-03
+almotriptan	1	exact	279645	almotriptan	IN	02-Nov-2026	source-checked	2026-12-03
+alogliptin	1	exact	1368001	alogliptin	IN	02-Nov-2026	source-checked	2026-12-03
+alpelisib	1	exact	2169285	alpelisib	IN	02-Nov-2026	source-checked	2026-12-03
+alprazolam	1	exact	596	alprazolam	IN	02-Nov-2026	source-checked	2026-12-03
+amantadine	1	exact	620	amantadine	IN	02-Nov-2026	source-checked	2026-12-03
+ambrisentan	1	exact	358274	ambrisentan	IN	02-Nov-2026	source-checked	2026-12-03
+amikacin	1	exact	641	amikacin	IN	02-Nov-2026	source-checked	2026-12-03
+amiloride	1	exact	644	amiloride	IN	02-Nov-2026	source-checked	2026-12-03
+amiodarone	1	exact	703	amiodarone	IN	02-Nov-2026	source-checked	2026-12-03
+amitriptyline	4	exact	704	amitriptyline	IN	02-Nov-2026	source-checked	2026-12-03
+amivantamab	1	exact	2549199	amivantamab	IN	02-Nov-2026	source-checked	2026-12-03
+amlodipine	3	exact	17767	amlodipine	IN	02-Nov-2026	source-checked	2026-12-03
+amoxapine	1	exact	722	amoxapine	IN	02-Nov-2026	source-checked	2026-12-03
+amphetamine	2	exact	725	amphetamine	IN	02-Nov-2026	source-checked	2026-12-03
+amphetamine formulations	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+anakinra	1	exact	72435	anakinra	IN	02-Nov-2026	source-checked	2026-12-03
+anakinra (jurisdiction-specific)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+analgesics	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+anastrozole	1	exact	84857	anastrozole	IN	02-Nov-2026	source-checked	2026-12-03
+anifrolumab	1	exact	2565265	anifrolumab	IN	02-Nov-2026	source-checked	2026-12-03
+anticoagulants in aps	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+antiemetics	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+antihypertensives	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+antiplatelet agents	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+antiseizure medications	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+apalutamide	1	exact	1999574	apalutamide	IN	02-Nov-2026	source-checked	2026-12-03
+apixaban	2	exact	1364430	apixaban	IN	02-Nov-2026	source-checked	2026-12-03
+apomorphine	1	exact	1043	apomorphine	IN	02-Nov-2026	source-checked	2026-12-03
+apremilast	2	exact	1492727	apremilast	IN	02-Nov-2026	source-checked	2026-12-03
+arbs	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+arginine	1	exact	1091	arginine	IN	02-Nov-2026	source-checked	2026-12-03
+aripiprazole	7	exact	89013	aripiprazole	IN	02-Nov-2026	source-checked	2026-12-03
+aripiprazole lauroxil	1	exact	1673265	aripiprazole lauroxil	IN	02-Nov-2026	source-checked	2026-12-03
+armodafinil	1	exact	641465	armodafinil	IN	02-Nov-2026	source-checked	2026-12-03
+arsenic trioxide	1	exact	18330	arsenic trioxide	IN	02-Nov-2026	source-checked	2026-12-03
+artemether/lumefantrine	1	exact	282448	artemether / lumefantrine	MIN	02-Nov-2026	source-checked	2026-12-03
+artesunate/amodiaquine	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+artificial tears	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+asciminib	1	exact	2584304	asciminib	IN	02-Nov-2026	source-checked	2026-12-03
+asenapine	2	exact	784649	asenapine	IN	02-Nov-2026	source-checked	2026-12-03
+asparaginase formulations	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+aspart	1	exact	51428	insulin aspart, human	IN	02-Nov-2026	source-checked	2026-12-03
+aspirin	3	exact	1191	aspirin	IN	02-Nov-2026	source-checked	2026-12-03
+atazanavir	1	exact	343047	atazanavir	IN	02-Nov-2026	source-checked	2026-12-03
+atenolol	5	exact	1202	atenolol	IN	02-Nov-2026	source-checked	2026-12-03
+atezolizumab	1	exact	1792776	atezolizumab	IN	02-Nov-2026	source-checked	2026-12-03
+atogepant	1	exact	2571813	atogepant	IN	02-Nov-2026	source-checked	2026-12-03
+atomoxetine	3	exact	38400	atomoxetine	IN	02-Nov-2026	source-checked	2026-12-03
+atorvastatin	2	exact	83367	atorvastatin	IN	02-Nov-2026	source-checked	2026-12-03
+atovaquone/proguanil	1	exact	284623	atovaquone / proguanil	MIN	02-Nov-2026	source-checked	2026-12-03
+atropine	1	exact	1223	atropine	IN	02-Nov-2026	source-checked	2026-12-03
+augmentation risk	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+axicabtagene ciloleucel	1	exact	1987398	axicabtagene ciloleucel	IN	02-Nov-2026	source-checked	2026-12-03
+azacitidine	1	exact	1251	azacitidine	IN	02-Nov-2026	source-checked	2026-12-03
+azathioprine	6	exact	1256	azathioprine	IN	02-Nov-2026	source-checked	2026-12-03
+azilsartan	1	exact	1091643	azilsartan	IN	02-Nov-2026	source-checked	2026-12-03
+azithromycin	1	exact	18631	azithromycin	IN	02-Nov-2026	source-checked	2026-12-03
+aztreonam	1	exact	1272	aztreonam	IN	02-Nov-2026	source-checked	2026-12-03
+b12	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+baclofen	3	exact	1292	baclofen	IN	02-Nov-2026	source-checked	2026-12-03
+baloxavir	1	exact	2197842	baloxavir	IN	02-Nov-2026	source-checked	2026-12-03
+balsalazide	1	exact	18747	balsalazide	IN	02-Nov-2026	source-checked	2026-12-03
+baricitinib	3	exact	2047232	baricitinib	IN	02-Nov-2026	source-checked	2026-12-03
+bedaquiline	1	exact	1364504	bedaquiline	IN	02-Nov-2026	source-checked	2026-12-03
+belimumab	1	exact	1092437	belimumab	IN	02-Nov-2026	source-checked	2026-12-03
+bempedoic acid	2	exact	2282403	bempedoic acid	IN	02-Nov-2026	source-checked	2026-12-03
+benazepril	1	exact	18867	benazepril	IN	02-Nov-2026	source-checked	2026-12-03
+bendamustine	1	exact	134547	bendamustine	IN	02-Nov-2026	source-checked	2026-12-03
+benzodiazepines	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+benzphetamine	1	exact	1422	benzphetamine	IN	02-Nov-2026	source-checked	2026-12-03
+benztropine	2	exact	1424	benztropine	IN	02-Nov-2026	source-checked	2026-12-03
+beta blockers	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+betamethasone	1	exact	1514	betamethasone	IN	02-Nov-2026	source-checked	2026-12-03
+bevacizumab	3	exact	253337	bevacizumab	IN	02-Nov-2026	source-checked	2026-12-03
+bicalutamide	1	exact	83008	bicalutamide	IN	02-Nov-2026	source-checked	2026-12-03
+bictegravir	1	exact	1999660	bictegravir	IN	02-Nov-2026	source-checked	2026-12-03
+bimekizumab	3	exact	2668041	bimekizumab	IN	02-Nov-2026	source-checked	2026-12-03
+binimetinib	1	exact	2049122	binimetinib	IN	02-Nov-2026	source-checked	2026-12-03
+bisoprolol	4	exact	19484	bisoprolol	IN	02-Nov-2026	source-checked	2026-12-03
+bleomycin	1	exact	1622	bleomycin	IN	02-Nov-2026	source-checked	2026-12-03
+blinatumomab	1	exact	1597258	blinatumomab	IN	02-Nov-2026	source-checked	2026-12-03
+bortezomib	1	exact	358258	bortezomib	IN	02-Nov-2026	source-checked	2026-12-03
+bosentan	1	exact	75207	bosentan	IN	02-Nov-2026	source-checked	2026-12-03
+bosutinib	1	exact	1307619	bosutinib	IN	02-Nov-2026	source-checked	2026-12-03
+brentuximab vedotin	1	exact	1147320	brentuximab vedotin	IN	02-Nov-2026	source-checked	2026-12-03
+brexanolone	1	exact	2121777	brexanolone	IN	02-Nov-2026	source-checked	2026-12-03
+brexpiprazole	3	exact	1658314	brexpiprazole	IN	02-Nov-2026	source-checked	2026-12-03
+brigatinib	1	exact	1921217	brigatinib	IN	02-Nov-2026	source-checked	2026-12-03
+brivaracetam	1	exact	1739745	brivaracetam	IN	02-Nov-2026	source-checked	2026-12-03
+brodalumab	1	exact	1872251	brodalumab	IN	02-Nov-2026	source-checked	2026-12-03
+bromocriptine-qr	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+budesonide	4	exact	19831	budesonide	IN	02-Nov-2026	source-checked	2026-12-03
+bumetanide	2	exact	1808	bumetanide	IN	02-Nov-2026	source-checked	2026-12-03
+bupropion	4	exact	42347	bupropion	IN	02-Nov-2026	source-checked	2026-12-03
+buspirone	2	exact	1827	buspirone	IN	02-Nov-2026	source-checked	2026-12-03
+cabazitaxel	1	exact	996051	cabazitaxel	IN	02-Nov-2026	source-checked	2026-12-03
+cabotegravir	1	exact	2475077	cabotegravir	IN	02-Nov-2026	source-checked	2026-12-03
+calcipotriene	1	exact	29365	calcipotriene	IN	02-Nov-2026	source-checked	2026-12-03
+calcitriol	1	exact	1894	calcitriol	IN	02-Nov-2026	source-checked	2026-12-03
+calcium	1	exact	1895	calcium	IN	02-Nov-2026	source-checked	2026-12-03
+canagliflozin	1	exact	1373458	canagliflozin	IN	02-Nov-2026	source-checked	2026-12-03
+candesartan	3	exact	214354	candesartan	IN	02-Nov-2026	source-checked	2026-12-03
+cannabidiol	1	exact	2045371	cannabidiol	IN	02-Nov-2026	source-checked	2026-12-03
+cannabis	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+capecitabine	3	exact	194000	capecitabine	IN	02-Nov-2026	source-checked	2026-12-03
+capivasertib	1	exact	2669967	capivasertib	IN	02-Nov-2026	source-checked	2026-12-03
+capmatinib	1	exact	2362165	capmatinib	IN	02-Nov-2026	source-checked	2026-12-03
+captopril	2	exact	1998	captopril	IN	02-Nov-2026	source-checked	2026-12-03
+carbamazepine	2	exact	2002	carbamazepine	IN	02-Nov-2026	source-checked	2026-12-03
+carbidopa/levodopa	1	exact	103990	carbidopa / levodopa	MIN	02-Nov-2026	source-checked	2026-12-03
+carbimazole	1	exact	2020	carbimazole	IN	02-Nov-2026	source-checked	2026-12-03
+carboplatin	3	exact	40048	carboplatin	IN	02-Nov-2026	source-checked	2026-12-03
+cariprazine	3	exact	1667655	cariprazine	IN	02-Nov-2026	source-checked	2026-12-03
+carvedilol	2	exact	20352	carvedilol	IN	02-Nov-2026	source-checked	2026-12-03
+casimersen	1	exact	2480096	casimersen	IN	02-Nov-2026	source-checked	2026-12-03
+celecoxib	3	exact	140587	celecoxib	IN	02-Nov-2026	source-checked	2026-12-03
+celiprolol (jurisdiction-specific)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+cemiplimab	1	exact	2058826	cemiplimab	IN	02-Nov-2026	source-checked	2026-12-03
+cenobamate	1	exact	2265690	cenobamate	IN	02-Nov-2026	source-checked	2026-12-03
+certolizumab	3	exact	709271	certolizumab pegol	IN	02-Nov-2026	source-checked	2026-12-03
+certolizumab pegol	2	exact	709271	certolizumab pegol	IN	02-Nov-2026	source-checked	2026-12-03
+cetuximab	1	exact	318341	cetuximab	IN	02-Nov-2026	source-checked	2026-12-03
+cevimeline	1	exact	44281	cevimeline	IN	02-Nov-2026	source-checked	2026-12-03
+chenodeoxycholic acid (ctx)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+chlordiazepoxide	1	exact	2356	chlordiazepoxide	IN	02-Nov-2026	source-checked	2026-12-03
+chloroquine	2	exact	2393	chloroquine	IN	02-Nov-2026	source-checked	2026-12-03
+chlorpromazine	2	exact	2403	chlorpromazine	IN	02-Nov-2026	source-checked	2026-12-03
+chlorthalidone	1	exact	2409	chlorthalidone	IN	02-Nov-2026	source-checked	2026-12-03
+cholestyramine	3	exact	2447	cholestyramine resin	IN	02-Nov-2026	source-checked	2026-12-03
+ciprofloxacin	1	exact	2551	ciprofloxacin	IN	02-Nov-2026	source-checked	2026-12-03
+cisplatin	2	exact	2555	cisplatin	IN	02-Nov-2026	source-checked	2026-12-03
+citalopram	5	exact	2556	citalopram	IN	02-Nov-2026	source-checked	2026-12-03
+citrulline	1	exact	2567	citrulline	IN	02-Nov-2026	source-checked	2026-12-03
+cladribine	2	exact	44157	cladribine	IN	02-Nov-2026	source-checked	2026-12-03
+clindamycin	1	exact	2582	clindamycin	IN	02-Nov-2026	source-checked	2026-12-03
+clobazam	1	exact	21241	clobazam	IN	02-Nov-2026	source-checked	2026-12-03
+clobetasol	3	exact	2590	clobetasol	IN	02-Nov-2026	source-checked	2026-12-03
+clofazimine	1	exact	2592	clofazimine	IN	02-Nov-2026	source-checked	2026-12-03
+clomipramine	4	exact	2597	clomipramine	IN	02-Nov-2026	source-checked	2026-12-03
+clonazepam	1	exact	2598	clonazepam	IN	02-Nov-2026	source-checked	2026-12-03
+clonidine	3	exact	2599	clonidine	IN	02-Nov-2026	source-checked	2026-12-03
+clonidine er	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+clonidine ir	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+clopidogrel	1	exact	32968	clopidogrel	IN	02-Nov-2026	source-checked	2026-12-03
+clorazepate	1	exact	2353	clorazepate	IN	02-Nov-2026	source-checked	2026-12-03
+clozapine	3	exact	2626	clozapine	IN	02-Nov-2026	source-checked	2026-12-03
+coal tar	1	exact	2635	coal tar	IN	02-Nov-2026	source-checked	2026-12-03
+cobicistat	1	exact	1306284	cobicistat	IN	02-Nov-2026	source-checked	2026-12-03
+cobimetinib	1	exact	1722365	cobimetinib	IN	02-Nov-2026	source-checked	2026-12-03
+coenzyme q10	1	exact	21406	ubidecarenone	IN	02-Nov-2026	source-checked	2026-12-03
+colchicine	1	exact	2683	colchicine	IN	02-Nov-2026	source-checked	2026-12-03
+colesevelam	2	exact	141626	colesevelam	IN	02-Nov-2026	source-checked	2026-12-03
+colestipol	1	exact	2685	colestipol	IN	02-Nov-2026	source-checked	2026-12-03
+corticotropin	1	exact	376	corticotropin	IN	02-Nov-2026	source-checked	2026-12-03
+cortisone acetate	1	exact	21655	cortisone acetate	PIN	02-Nov-2026	source-checked	2026-12-03
+crizanlizumab	1	exact	2262279	crizanlizumab	IN	02-Nov-2026	source-checked	2026-12-03
+crizotinib	1	exact	1148495	crizotinib	IN	02-Nov-2026	source-checked	2026-12-03
+cyclophosphamide	8	exact	3002	cyclophosphamide	IN	02-Nov-2026	source-checked	2026-12-03
+cycloserine	1	exact	3007	cycloserine	IN	02-Nov-2026	source-checked	2026-12-03
+cyclosporine	6	exact	3008	cyclosporine	IN	02-Nov-2026	source-checked	2026-12-03
+cyclosporine ophthalmic	1	other-tty	1156187	cyclosporine Ophthalmic Product	SCDG	02-Nov-2026	needs review	2026-12-03
+cytarabine	1	exact	3041	cytarabine	IN	02-Nov-2026	source-checked	2026-12-03
+dabigatran	1	exact	1546356	dabigatran	IN	02-Nov-2026	source-checked	2026-12-03
+dabrafenib	2	exact	1424911	dabrafenib	IN	02-Nov-2026	source-checked	2026-12-03
+dacarbazine	2	exact	3098	dacarbazine	IN	02-Nov-2026	source-checked	2026-12-03
+dacomitinib	1	exact	2058849	dacomitinib	IN	02-Nov-2026	source-checked	2026-12-03
+dalfampridine	1	exact	897018	dalfampridine	IN	02-Nov-2026	source-checked	2026-12-03
+dalfampridine (selected episodic ataxia off-label)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+dapagliflozin	2	exact	1488564	dapagliflozin	IN	02-Nov-2026	source-checked	2026-12-03
+dapsone	2	exact	3108	dapsone	IN	02-Nov-2026	source-checked	2026-12-03
+darolutamide	1	exact	2180325	darolutamide	IN	02-Nov-2026	source-checked	2026-12-03
+darunavir	1	exact	460132	darunavir	IN	02-Nov-2026	source-checked	2026-12-03
+dasatinib	1	exact	475342	dasatinib	IN	02-Nov-2026	source-checked	2026-12-03
+dasiglucagon	1	exact	2535233	dasiglucagon	IN	02-Nov-2026	source-checked	2026-12-03
+daunorubicin	1	exact	3109	daunorubicin	IN	02-Nov-2026	source-checked	2026-12-03
+decitabine	1	exact	15657	decitabine	IN	02-Nov-2026	source-checked	2026-12-03
+deferasirox	1	exact	614373	deferasirox	IN	02-Nov-2026	source-checked	2026-12-03
+deferiprone	1	exact	11645	deferiprone	IN	02-Nov-2026	source-checked	2026-12-03
+deferoxamine	1	exact	3131	deferoxamine	IN	02-Nov-2026	source-checked	2026-12-03
+deflazacort	1	exact	22396	deflazacort	IN	02-Nov-2026	source-checked	2026-12-03
+degarelix	1	exact	475230	degarelix	IN	02-Nov-2026	source-checked	2026-12-03
+degludec	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+dehydroepiandrosterone	1	exact	3143	prasterone	IN	02-Nov-2026	source-checked	2026-12-03
+delamanid	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+delandistrogene moxeparvovec	1	exact	2641675	delandistrogene moxeparvovec	IN	02-Nov-2026	source-checked	2026-12-03
+desiccated thyroid	1	normalized	10572	thyroid (USP)	IN	02-Nov-2026	candidate	2026-12-03
+desipramine	2	exact	3247	desipramine	IN	02-Nov-2026	source-checked	2026-12-03
+desvenlafaxine	1	exact	734064	desvenlafaxine	IN	02-Nov-2026	source-checked	2026-12-03
+detemir	1	exact	139825	insulin detemir	IN	02-Nov-2026	source-checked	2026-12-03
+deucravacitinib	1	exact	2612087	deucravacitinib	IN	02-Nov-2026	source-checked	2026-12-03
+deuruxolitinib	1	exact	2716558	deuruxolitinib	IN	02-Nov-2026	source-checked	2026-12-03
+deutetrabenazine	2	exact	1876905	deutetrabenazine	IN	02-Nov-2026	source-checked	2026-12-03
+dexamethasone	2	exact	3264	dexamethasone	IN	02-Nov-2026	source-checked	2026-12-03
+dexmethylphenidate	1	exact	352372	dexmethylphenidate	IN	02-Nov-2026	source-checked	2026-12-03
+dextroamphetamine	1	exact	3288	dextroamphetamine	IN	02-Nov-2026	source-checked	2026-12-03
+dextromethorphan/bupropion	1	normalized	2611256	bupropion / dextromethorphan	MIN	02-Nov-2026	candidate	2026-12-03
+dextromethorphan/quinidine	1	exact	1040053	dextromethorphan / quinidine	MIN	02-Nov-2026	source-checked	2026-12-03
+dextrose	1	exact	4850	glucose	IN	02-Nov-2026	source-checked	2026-12-03
+diazepam	2	exact	3322	diazepam	IN	02-Nov-2026	source-checked	2026-12-03
+diclofenac	2	exact	3355	diclofenac	IN	02-Nov-2026	source-checked	2026-12-03
+diethylpropion	1	exact	3389	diethylpropion	IN	02-Nov-2026	source-checked	2026-12-03
+digoxin	2	exact	3407	digoxin	IN	02-Nov-2026	source-checked	2026-12-03
+dihydroartemisinin/piperaquine	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+dihydroergotamine	1	exact	3418	dihydroergotamine	IN	02-Nov-2026	source-checked	2026-12-03
+diltiazem	4	exact	3443	diltiazem	IN	02-Nov-2026	source-checked	2026-12-03
+dimethyl fumarate	1	exact	1373478	dimethyl fumarate	IN	02-Nov-2026	source-checked	2026-12-03
+diphenylcyclopropenone	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+diroximel fumarate	1	exact	2261783	diroximel fumarate	IN	02-Nov-2026	source-checked	2026-12-03
+disopyramide	1	exact	3541	disopyramide	IN	02-Nov-2026	source-checked	2026-12-03
+divalproex	1	exact	11118	valproic acid	PIN	02-Nov-2026	source-checked	2026-12-03
+divalproex/valproate	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+docetaxel	4	exact	72962	docetaxel	IN	02-Nov-2026	source-checked	2026-12-03
+dofetilide	1	exact	49247	dofetilide	IN	02-Nov-2026	source-checked	2026-12-03
+dolutegravir	1	exact	1433868	dolutegravir	IN	02-Nov-2026	source-checked	2026-12-03
+donanemab	1	exact	2687966	donanemab	IN	02-Nov-2026	source-checked	2026-12-03
+donepezil	1	exact	135447	donepezil	IN	02-Nov-2026	source-checked	2026-12-03
+doravirine	1	exact	2055755	doravirine	IN	02-Nov-2026	source-checked	2026-12-03
+dornase alfa	1	exact	337623	dornase alfa	IN	02-Nov-2026	source-checked	2026-12-03
+doxazosin	1	exact	49276	doxazosin	IN	02-Nov-2026	source-checked	2026-12-03
+doxepin	1	exact	3638	doxepin	IN	02-Nov-2026	source-checked	2026-12-03
+doxorubicin	2	exact	3639	doxorubicin	IN	02-Nov-2026	source-checked	2026-12-03
+doxycycline	1	exact	3640	doxycycline	IN	02-Nov-2026	source-checked	2026-12-03
+dronedarone	1	exact	233698	dronedarone	IN	02-Nov-2026	source-checked	2026-12-03
+droxidopa	1	exact	1489913	droxidopa	IN	02-Nov-2026	source-checked	2026-12-03
+dulaglutide	1	exact	1551291	dulaglutide	IN	02-Nov-2026	source-checked	2026-12-03
+duloxetine	4	exact	72625	duloxetine	IN	02-Nov-2026	source-checked	2026-12-03
+durvalumab	1	exact	1919503	durvalumab	IN	02-Nov-2026	source-checked	2026-12-03
+eculizumab	1	exact	591781	eculizumab	IN	02-Nov-2026	source-checked	2026-12-03
+edaravone	1	exact	1921877	edaravone	IN	02-Nov-2026	source-checked	2026-12-03
+edoxaban	1	exact	1599538	edoxaban	IN	02-Nov-2026	source-checked	2026-12-03
+efavirenz	1	exact	195085	efavirenz	IN	02-Nov-2026	source-checked	2026-12-03
+efgartigimod alfa	1	exact	2587717	efgartigimod alfa	IN	02-Nov-2026	source-checked	2026-12-03
+elacestrant	1	exact	2628469	elacestrant	IN	02-Nov-2026	source-checked	2026-12-03
+elamipretide	1	exact	2725600	elamipretide	IN	02-Nov-2026	source-checked	2026-12-03
+elbasvir/grazoprevir	1	exact	1734635	elbasvir / grazoprevir	MIN	02-Nov-2026	source-checked	2026-12-03
+eletriptan	1	exact	231049	eletriptan	IN	02-Nov-2026	source-checked	2026-12-03
+elexacaftor/tezacaftor/ivacaftor	1	normalized	2257010	elexacaftor / ivacaftor / tezacaftor	MIN	02-Nov-2026	candidate	2026-12-03
+empagliflozin	2	exact	1545653	empagliflozin	IN	02-Nov-2026	source-checked	2026-12-03
+emtricitabine	1	exact	276237	emtricitabine	IN	02-Nov-2026	source-checked	2026-12-03
+enalapril	2	exact	3827	enalapril	IN	02-Nov-2026	source-checked	2026-12-03
+enasidenib	1	exact	1940332	enasidenib	IN	02-Nov-2026	source-checked	2026-12-03
+encorafenib	2	exact	2049106	encorafenib	IN	02-Nov-2026	source-checked	2026-12-03
+enfuvirtide	1	exact	139896	enfuvirtide	IN	02-Nov-2026	source-checked	2026-12-03
+enoxaparin	1	exact	67108	enoxaparin	IN	02-Nov-2026	source-checked	2026-12-03
+entacapone	1	exact	60307	entacapone	IN	02-Nov-2026	source-checked	2026-12-03
+entecavir	1	exact	306266	entecavir	IN	02-Nov-2026	source-checked	2026-12-03
+entrectinib	2	exact	2197862	entrectinib	IN	02-Nov-2026	source-checked	2026-12-03
+enzalutamide	1	exact	1307298	enzalutamide	IN	02-Nov-2026	source-checked	2026-12-03
+epcoritamab	1	exact	2637392	epcoritamab	IN	02-Nov-2026	source-checked	2026-12-03
+eplerenone	2	exact	298869	eplerenone	IN	02-Nov-2026	source-checked	2026-12-03
+epoprostenol	1	exact	8814	epoprostenol	IN	02-Nov-2026	source-checked	2026-12-03
+eprosartan	1	exact	83515	eprosartan	IN	02-Nov-2026	source-checked	2026-12-03
+eptinezumab	1	exact	2282660	eptinezumab	IN	02-Nov-2026	source-checked	2026-12-03
+erenumab	1	exact	2045613	erenumab	IN	02-Nov-2026	source-checked	2026-12-03
+eribulin	1	exact	1045453	eribulin	IN	02-Nov-2026	source-checked	2026-12-03
+erlotinib	1	exact	337525	erlotinib	IN	02-Nov-2026	source-checked	2026-12-03
+ertugliflozin	1	exact	1992672	ertugliflozin	IN	02-Nov-2026	source-checked	2026-12-03
+escitalopram	6	exact	321988	escitalopram	IN	02-Nov-2026	source-checked	2026-12-03
+esketamine	1	exact	2119365	esketamine	IN	02-Nov-2026	source-checked	2026-12-03
+eslicarbazepine	1	exact	1482502	eslicarbazepine	IN	02-Nov-2026	source-checked	2026-12-03
+etanercept	4	exact	214555	etanercept	IN	02-Nov-2026	source-checked	2026-12-03
+eteplirsen	1	exact	1810569	eteplirsen	IN	02-Nov-2026	source-checked	2026-12-03
+ethambutol	1	exact	4110	ethambutol	IN	02-Nov-2026	source-checked	2026-12-03
+ethionamide	1	exact	4127	ethionamide	IN	02-Nov-2026	source-checked	2026-12-03
+ethosuximide	1	exact	4135	ethosuximide	IN	02-Nov-2026	source-checked	2026-12-03
+etoposide	2	exact	4179	etoposide	IN	02-Nov-2026	source-checked	2026-12-03
+etrasimod	1	exact	2668045	etrasimod	IN	02-Nov-2026	source-checked	2026-12-03
+etravirine	1	exact	475969	etravirine	IN	02-Nov-2026	source-checked	2026-12-03
+everolimus	2	exact	141704	everolimus	IN	02-Nov-2026	source-checked	2026-12-03
+evinacumab	1	exact	2478335	evinacumab	IN	02-Nov-2026	source-checked	2026-12-03
+evolocumab	2	exact	1665684	evolocumab	IN	02-Nov-2026	source-checked	2026-12-03
+exagamglogene autotemcel	1	exact	2671667	exagamglogene autotemcel	IN	02-Nov-2026	source-checked	2026-12-03
+exemestane	1	exact	258494	exemestane	IN	02-Nov-2026	source-checked	2026-12-03
+exenatide	1	exact	60548	exenatide	IN	02-Nov-2026	source-checked	2026-12-03
+ezetimibe	3	exact	341248	ezetimibe	IN	02-Nov-2026	source-checked	2026-12-03
+fat-soluble vitamins	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+felbamate	1	exact	24812	felbamate	IN	02-Nov-2026	source-checked	2026-12-03
+felodipine	1	exact	4316	felodipine	IN	02-Nov-2026	source-checked	2026-12-03
+fenfluramine	1	exact	4328	fenfluramine	IN	02-Nov-2026	source-checked	2026-12-03
+ferric carboxymaltose	1	exact	1433693	ferric carboxymaltose	IN	02-Nov-2026	source-checked	2026-12-03
+fingolimod	1	exact	1012892	fingolimod	IN	02-Nov-2026	source-checked	2026-12-03
+flecainide	1	exact	4441	flecainide	IN	02-Nov-2026	source-checked	2026-12-03
+fludrocortisone	1	exact	4452	fludrocortisone	IN	02-Nov-2026	source-checked	2026-12-03
+fluorouracil	2	exact	4492	fluorouracil	IN	02-Nov-2026	source-checked	2026-12-03
+fluoxetine	8	exact	4493	fluoxetine	IN	02-Nov-2026	source-checked	2026-12-03
+fluphenazine	1	exact	4496	fluphenazine	IN	02-Nov-2026	source-checked	2026-12-03
+fluphenazine decanoate	1	exact	25190	fluphenazine decanoate	PIN	02-Nov-2026	source-checked	2026-12-03
+flutamide	1	exact	4508	flutamide	IN	02-Nov-2026	source-checked	2026-12-03
+fluvastatin	1	exact	41127	fluvastatin	IN	02-Nov-2026	source-checked	2026-12-03
+fluvoxamine	2	exact	42355	fluvoxamine	IN	02-Nov-2026	source-checked	2026-12-03
+fluvoxamine (us mdd off-label)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+fluvoxamine cr	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+folic acid	2	exact	4511	folic acid	IN	02-Nov-2026	source-checked	2026-12-03
+folinic acid	1	exact	6313	leucovorin	IN	02-Nov-2026	source-checked	2026-12-03
+foscarbidopa/foslevodopa	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+fosinopril	1	exact	50166	fosinopril	IN	02-Nov-2026	source-checked	2026-12-03
+fosphenytoin	1	exact	72236	fosphenytoin	IN	02-Nov-2026	source-checked	2026-12-03
+fostemsavir	1	exact	2380373	fostemsavir	IN	02-Nov-2026	source-checked	2026-12-03
+fremanezumab	1	exact	2056691	fremanezumab	IN	02-Nov-2026	source-checked	2026-12-03
+frovatriptan	1	exact	228783	frovatriptan	IN	02-Nov-2026	source-checked	2026-12-03
+fruquintinib	1	exact	2670179	fruquintinib	IN	02-Nov-2026	source-checked	2026-12-03
+fulvestrant	1	exact	282357	fulvestrant	IN	02-Nov-2026	source-checked	2026-12-03
+furosemide	2	exact	4603	furosemide	IN	02-Nov-2026	source-checked	2026-12-03
+gabapentin	4	exact	25480	gabapentin	IN	02-Nov-2026	source-checked	2026-12-03
+gabapentin enacarbil	1	exact	1101333	gabapentin enacarbil	PIN	02-Nov-2026	source-checked	2026-12-03
+galantamine	1	exact	4637	galantamine	IN	02-Nov-2026	source-checked	2026-12-03
+galcanezumab	1	exact	2058846	galcanezumab	IN	02-Nov-2026	source-checked	2026-12-03
+ganaxolone	1	exact	2604689	ganaxolone	IN	02-Nov-2026	source-checked	2026-12-03
+gefitinib	1	exact	328134	gefitinib	IN	02-Nov-2026	source-checked	2026-12-03
+gemcitabine	5	exact	12574	gemcitabine	IN	02-Nov-2026	source-checked	2026-12-03
+gemtuzumab ozogamicin	1	exact	1294580	gemtuzumab ozogamicin	IN	02-Nov-2026	source-checked	2026-12-03
+gilteritinib	1	exact	2105806	gilteritinib	IN	02-Nov-2026	source-checked	2026-12-03
+givinostat	1	exact	2678889	givinostat	IN	02-Nov-2026	source-checked	2026-12-03
+glargine	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+glatiramer acetate	1	exact	84375	glatiramer acetate	PIN	02-Nov-2026	source-checked	2026-12-03
+glecaprevir/pibrentasvir	1	exact	1940702	glecaprevir / pibrentasvir	MIN	02-Nov-2026	source-checked	2026-12-03
+glimepiride	1	exact	25789	glimepiride	IN	02-Nov-2026	source-checked	2026-12-03
+glipizide	1	exact	4821	glipizide	IN	02-Nov-2026	source-checked	2026-12-03
+glofitamab	1	exact	2639782	glofitamab	IN	02-Nov-2026	source-checked	2026-12-03
+glp-1 agonists	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+glp-1 receptor agonists	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+glucagon	1	exact	4832	glucagon	IN	02-Nov-2026	source-checked	2026-12-03
+glucose	1	exact	4850	glucose	IN	02-Nov-2026	source-checked	2026-12-03
+glulisine	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+glyburide	1	exact	4815	glyburide	IN	02-Nov-2026	source-checked	2026-12-03
+glycopyrrolate	1	exact	4955	glycopyrrolate	PIN	02-Nov-2026	source-checked	2026-12-03
+golimumab	4	exact	819300	golimumab	IN	02-Nov-2026	source-checked	2026-12-03
+golodirsen	1	exact	2267207	golodirsen	IN	02-Nov-2026	source-checked	2026-12-03
+goserelin	2	exact	50610	goserelin	IN	02-Nov-2026	source-checked	2026-12-03
+guanfacine	3	exact	40114	guanfacine	IN	02-Nov-2026	source-checked	2026-12-03
+guanfacine er	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+guanfacine ir	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+guselkumab	4	exact	1928588	guselkumab	IN	02-Nov-2026	source-checked	2026-12-03
+haloperidol	3	exact	5093	haloperidol	IN	02-Nov-2026	source-checked	2026-12-03
+haloperidol decanoate	1	exact	26420	haloperidol decanoate	PIN	02-Nov-2026	source-checked	2026-12-03
+heparin	1	exact	235473;5224	heparin, porcine;heparin	PIN;IN	02-Nov-2026	source-checked	2026-12-03
+hpv vaccines	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+hydralazine	1	exact	5470	hydralazine	IN	02-Nov-2026	source-checked	2026-12-03
+hydralazine/isosorbide dinitrate	1	normalized	608424	hydralazine / isosorbide dinitrate	MIN	02-Nov-2026	candidate	2026-12-03
+hydrochlorothiazide	1	exact	5487	hydrochlorothiazide	IN	02-Nov-2026	source-checked	2026-12-03
+hydrocortisone	3	exact	5492	hydrocortisone	IN	02-Nov-2026	source-checked	2026-12-03
+hydroxychloroquine	3	exact	5521	hydroxychloroquine	IN	02-Nov-2026	source-checked	2026-12-03
+hydroxyurea	1	exact	5552	hydroxyurea	IN	02-Nov-2026	source-checked	2026-12-03
+hydroxyzine	1	exact	5553	hydroxyzine	IN	02-Nov-2026	source-checked	2026-12-03
+hypertonic saline	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+ibalizumab	1	exact	2043283	ibalizumab	IN	02-Nov-2026	source-checked	2026-12-03
+ibrutinib	1	exact	1442981	ibrutinib	IN	02-Nov-2026	source-checked	2026-12-03
+ibuprofen	5	exact	5640	ibuprofen	IN	02-Nov-2026	source-checked	2026-12-03
+ibutilide	1	exact	41289	ibutilide	IN	02-Nov-2026	source-checked	2026-12-03
+idarubicin	1	exact	5650	idarubicin	IN	02-Nov-2026	source-checked	2026-12-03
+idebenone	1	exact	51296	idebenone	IN	02-Nov-2026	source-checked	2026-12-03
+iloperidone	1	exact	73178	iloperidone	IN	02-Nov-2026	source-checked	2026-12-03
+iloprost	1	exact	40138	iloprost	IN	02-Nov-2026	source-checked	2026-12-03
+imatinib	2	exact	282388	imatinib	IN	02-Nov-2026	source-checked	2026-12-03
+imipramine	3	exact	5691	imipramine	IN	02-Nov-2026	source-checked	2026-12-03
+imiquimod	1	exact	59943	imiquimod	IN	02-Nov-2026	source-checked	2026-12-03
+inavolisib	1	exact	2695422	inavolisib	IN	02-Nov-2026	source-checked	2026-12-03
+inclisiran	2	exact	2588243	inclisiran	IN	02-Nov-2026	source-checked	2026-12-03
+indapamide	1	exact	5764	indapamide	IN	02-Nov-2026	source-checked	2026-12-03
+indomethacin	1	exact	5781	indomethacin	IN	02-Nov-2026	source-checked	2026-12-03
+infliximab	6	exact	191831	infliximab	IN	02-Nov-2026	source-checked	2026-12-03
+inhaled human insulin	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+inhaled tobramycin	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+injectable hydrocortisone	1	other-tty	1738585	hydrocortisone Injection	SCDF	02-Nov-2026	needs review	2026-12-03
+inotuzumab ozogamicin	1	exact	1942950	inotuzumab ozogamicin	IN	02-Nov-2026	source-checked	2026-12-03
+insulin formulations	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+interferon beta-1a	1	exact	75917	interferon beta-1a	IN	02-Nov-2026	source-checked	2026-12-03
+interferon beta-1b	1	exact	72257	interferon beta-1b	IN	02-Nov-2026	source-checked	2026-12-03
+ipilimumab	3	exact	1094833	ipilimumab	IN	02-Nov-2026	source-checked	2026-12-03
+irbesartan	1	exact	83818	irbesartan	IN	02-Nov-2026	source-checked	2026-12-03
+irinotecan	3	exact	51499	irinotecan	IN	02-Nov-2026	source-checked	2026-12-03
+iron	2	exact	90176	iron	IN	02-Nov-2026	source-checked	2026-12-03
+isocarboxazid	1	exact	6011	isocarboxazid	IN	02-Nov-2026	source-checked	2026-12-03
+isoniazid	1	exact	6038	isoniazid	IN	02-Nov-2026	source-checked	2026-12-03
+isosorbide mononitrate	1	exact	28004	isosorbide mononitrate	PIN	02-Nov-2026	source-checked	2026-12-03
+istradefylline	1	exact	2199015	istradefylline	IN	02-Nov-2026	source-checked	2026-12-03
+iv artesunate	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+iv immunoglobulin	3	normalized	42386	immunoglobulins, intravenous	PIN	02-Nov-2026	candidate	2026-12-03
+iv saline	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+ivabradine	1	exact	1649480	ivabradine	IN	02-Nov-2026	source-checked	2026-12-03
+ivacaftor	1	exact	1243041	ivacaftor	IN	02-Nov-2026	source-checked	2026-12-03
+ivosidenib	1	exact	2049873	ivosidenib	IN	02-Nov-2026	source-checked	2026-12-03
+ixekizumab	3	exact	1745099	ixekizumab	IN	02-Nov-2026	source-checked	2026-12-03
+ketamine	3	exact	6130	ketamine	IN	02-Nov-2026	source-checked	2026-12-03
+l-glutamine	1	exact	4885	glutamine	IN	02-Nov-2026	source-checked	2026-12-03
+labetalol	1	exact	6185	labetalol	IN	02-Nov-2026	source-checked	2026-12-03
+lacosamide	1	exact	623400	lacosamide	IN	02-Nov-2026	source-checked	2026-12-03
+lamivudine	2	exact	68244	lamivudine	IN	02-Nov-2026	source-checked	2026-12-03
+lamotrigine	5	exact	28439	lamotrigine	IN	02-Nov-2026	source-checked	2026-12-03
+lapatinib	1	exact	480167	lapatinib	IN	02-Nov-2026	source-checked	2026-12-03
+larotrectinib	1	exact	2105628	larotrectinib	IN	02-Nov-2026	source-checked	2026-12-03
+lasmiditan	1	exact	2256930	lasmiditan	IN	02-Nov-2026	source-checked	2026-12-03
+lazertinib	1	exact	2691150	lazertinib	IN	02-Nov-2026	source-checked	2026-12-03
+lecanemab	1	exact	2626143	lecanemab	IN	02-Nov-2026	source-checked	2026-12-03
+ledipasvir/sofosbuvir	1	exact	1591942	ledipasvir / sofosbuvir	MIN	02-Nov-2026	source-checked	2026-12-03
+leflunomide	2	exact	27169	leflunomide	IN	02-Nov-2026	source-checked	2026-12-03
+lenacapavir	1	exact	2625651	lenacapavir	IN	02-Nov-2026	source-checked	2026-12-03
+lenalidomide	1	exact	342369	lenalidomide	IN	02-Nov-2026	source-checked	2026-12-03
+letrozole	2	exact	72965	letrozole	IN	02-Nov-2026	source-checked	2026-12-03
+leucovorin	2	exact	6313	leucovorin	IN	02-Nov-2026	source-checked	2026-12-03
+leuprolide	1	exact	42375	leuprolide	IN	02-Nov-2026	source-checked	2026-12-03
+levetiracetam	3	exact	114477	levetiracetam	IN	02-Nov-2026	source-checked	2026-12-03
+levocarnitine	1	exact	42955	levocarnitine	IN	02-Nov-2026	source-checked	2026-12-03
+levodopa inhalation	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+levofloxacin	1	exact	82122	levofloxacin	IN	02-Nov-2026	source-checked	2026-12-03
+levomilnacipran	1	exact	1433212	levomilnacipran	IN	02-Nov-2026	source-checked	2026-12-03
+levothyroxine	2	exact	10582	levothyroxine	IN	02-Nov-2026	source-checked	2026-12-03
+levothyroxine / liothyronine	1	exact	465675	levothyroxine / liothyronine	MIN	02-Nov-2026	source-checked	2026-12-03
+levothyroxine/liothyronine	1	exact	465675	levothyroxine / liothyronine	MIN	02-Nov-2026	source-checked	2026-12-03
+lifileucel	1	exact	2675860	lifileucel	IN	02-Nov-2026	source-checked	2026-12-03
+lifitegrast	1	exact	1801820	lifitegrast	IN	02-Nov-2026	source-checked	2026-12-03
+linagliptin	1	exact	1100699	linagliptin	IN	02-Nov-2026	source-checked	2026-12-03
+linezolid	1	exact	190376	linezolid	IN	02-Nov-2026	source-checked	2026-12-03
+liothyronine	2	exact	10814	liothyronine	IN	02-Nov-2026	source-checked	2026-12-03
+liposomal irinotecan	1	normalized	1719767;1719768	irinotecan hydrochloride liposome;irinotecan liposomal	PIN;PIN	02-Nov-2026	candidate	2026-12-03
+liraglutide	2	exact	475968	liraglutide	IN	02-Nov-2026	source-checked	2026-12-03
+lisdexamfetamine	1	exact	700810	lisdexamfetamine	IN	02-Nov-2026	source-checked	2026-12-03
+lisinopril	2	exact	29046	lisinopril	IN	02-Nov-2026	source-checked	2026-12-03
+lisocabtagene maraleucel	1	exact	2479136	lisocabtagene maraleucel	IN	02-Nov-2026	source-checked	2026-12-03
+lispro	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+lithium	2	exact	6448	lithium	IN	02-Nov-2026	source-checked	2026-12-03
+lixisenatide	1	exact	1440051	lixisenatide	IN	02-Nov-2026	source-checked	2026-12-03
+local corticosteroids	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+lomitapide	1	exact	1364479	lomitapide	IN	02-Nov-2026	source-checked	2026-12-03
+loncastuximab tesirine	1	exact	2540964	loncastuximab tesirine	IN	02-Nov-2026	source-checked	2026-12-03
+lorazepam	3	exact	6470	lorazepam	IN	02-Nov-2026	source-checked	2026-12-03
+lorazepam / clonazepam	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+lorlatinib	1	exact	2103164	lorlatinib	IN	02-Nov-2026	source-checked	2026-12-03
+losartan	3	exact	52175	losartan	IN	02-Nov-2026	source-checked	2026-12-03
+lovastatin	1	exact	6472	lovastatin	IN	02-Nov-2026	source-checked	2026-12-03
+lovotibeglogene autotemcel	1	exact	2671958	lovotibeglogene autotemcel	IN	02-Nov-2026	source-checked	2026-12-03
+low molecular weight heparin	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+loxapine	1	exact	6475	loxapine	IN	02-Nov-2026	source-checked	2026-12-03
+lumacaftor/ivacaftor	1	normalized	1655927	ivacaftor / lumacaftor	MIN	02-Nov-2026	candidate	2026-12-03
+lumateperone	2	exact	2275602	lumateperone	IN	02-Nov-2026	source-checked	2026-12-03
+lurasidone	2	exact	1040028	lurasidone	IN	02-Nov-2026	source-checked	2026-12-03
+lurbinectedin	1	exact	2374729	lurbinectedin	IN	02-Nov-2026	source-checked	2026-12-03
+lutetium-177 vipivotide tetraxetan	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+macitentan	1	exact	1442132	macitentan	IN	02-Nov-2026	source-checked	2026-12-03
+magnesium sulfate	1	exact	6585	magnesium sulfate	IN	02-Nov-2026	source-checked	2026-12-03
+maprotiline	1	exact	6646	maprotiline	IN	02-Nov-2026	source-checked	2026-12-03
+maraviroc	1	exact	620216	maraviroc	IN	02-Nov-2026	source-checked	2026-12-03
+mavacamten	1	exact	2600867	mavacamten	IN	02-Nov-2026	source-checked	2026-12-03
+mefloquine	1	exact	6694	mefloquine	IN	02-Nov-2026	source-checked	2026-12-03
+melatonin	2	exact	6711	melatonin	IN	02-Nov-2026	source-checked	2026-12-03
+memantine	2	exact	6719	memantine	IN	02-Nov-2026	source-checked	2026-12-03
+memantine/donepezil	1	normalized	1430990	donepezil / memantine	MIN	02-Nov-2026	candidate	2026-12-03
+mercaptopurine	4	exact	103	mercaptopurine	IN	02-Nov-2026	source-checked	2026-12-03
+mesalamine	1	exact	52582	mesalamine	IN	02-Nov-2026	source-checked	2026-12-03
+metformin	4	exact	6809	metformin	IN	02-Nov-2026	source-checked	2026-12-03
+methamphetamine	1	exact	6816	methamphetamine	IN	02-Nov-2026	source-checked	2026-12-03
+methimazole	1	exact	6835	methimazole	IN	02-Nov-2026	source-checked	2026-12-03
+methotrexate	9	exact	6851	methotrexate	IN	02-Nov-2026	source-checked	2026-12-03
+methyldopa	1	exact	6876	methyldopa	IN	02-Nov-2026	source-checked	2026-12-03
+methylphenidate	4	exact	6901	methylphenidate	IN	02-Nov-2026	source-checked	2026-12-03
+methylprednisolone	8	exact	6902	methylprednisolone	IN	02-Nov-2026	source-checked	2026-12-03
+metoclopramide	2	exact	6915	metoclopramide	IN	02-Nov-2026	source-checked	2026-12-03
+metoprolol	5	exact	6918	metoprolol	IN	02-Nov-2026	source-checked	2026-12-03
+metoprolol succinate	1	exact	221124	metoprolol succinate	PIN	02-Nov-2026	source-checked	2026-12-03
+metronidazole	1	exact	6922	metronidazole	IN	02-Nov-2026	source-checked	2026-12-03
+mexiletine	1	exact	6926	mexiletine	IN	02-Nov-2026	source-checked	2026-12-03
+midazolam	1	exact	6960	midazolam	IN	02-Nov-2026	source-checked	2026-12-03
+midostaurin	1	exact	1919083	midostaurin	IN	02-Nov-2026	source-checked	2026-12-03
+miglitol	1	exact	30009	miglitol	IN	02-Nov-2026	source-checked	2026-12-03
+milnacipran (not us mdd approved)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+mineralocorticoid antagonists	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+minoxidil	2	exact	6984	minoxidil	IN	02-Nov-2026	source-checked	2026-12-03
+mirikizumab	2	exact	2668384	mirikizumab	IN	02-Nov-2026	source-checked	2026-12-03
+mirtazapine	3	exact	15996	mirtazapine	IN	02-Nov-2026	source-checked	2026-12-03
+mirvetuximab soravtansine	1	exact	2621548	mirvetuximab soravtansine	IN	02-Nov-2026	source-checked	2026-12-03
+mixed amphetamine salts	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+mixed oxybate salts	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+moclobemide	1	exact	30121	moclobemide	IN	02-Nov-2026	source-checked	2026-12-03
+modafinil	3	exact	30125	modafinil	IN	02-Nov-2026	source-checked	2026-12-03
+modafinil / armodafinil	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+molindone	1	exact	7019	molindone	IN	02-Nov-2026	source-checked	2026-12-03
+molnupiravir	1	exact	2587901	molnupiravir	IN	02-Nov-2026	source-checked	2026-12-03
+mometasone	1	exact	108118	mometasone	IN	02-Nov-2026	source-checked	2026-12-03
+monobenzone	1	exact	17145	monobenzone	IN	02-Nov-2026	source-checked	2026-12-03
+monomethyl fumarate	1	exact	1546433	monomethyl fumarate	IN	02-Nov-2026	source-checked	2026-12-03
+mosunetuzumab	1	exact	2625122	mosunetuzumab	IN	02-Nov-2026	source-checked	2026-12-03
+moxifloxacin	1	exact	139462	moxifloxacin	IN	02-Nov-2026	source-checked	2026-12-03
+mycophenolate	4	exact	265323	mycophenolate	IN	02-Nov-2026	source-checked	2026-12-03
+mycophenolate mofetil	3	exact	68149	mycophenolate mofetil	IN	02-Nov-2026	source-checked	2026-12-03
+mycophenolic acid	1	exact	7145	mycophenolic acid	IN	02-Nov-2026	source-checked	2026-12-03
+n-acetylcysteine	1	exact	197	acetylcysteine	IN	02-Nov-2026	source-checked	2026-12-03
+n-acetylcysteine / epa	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+nab-paclitaxel	1	exact	486610	paclitaxel protein-bound	PIN	02-Nov-2026	source-checked	2026-12-03
+nadolol	1	exact	7226	nadolol	IN	02-Nov-2026	source-checked	2026-12-03
+naltrexone/bupropion	1	normalized	1551467	bupropion / naltrexone	MIN	02-Nov-2026	candidate	2026-12-03
+naproxen	4	exact	7258	naproxen	IN	02-Nov-2026	source-checked	2026-12-03
+naratriptan	1	exact	141366	naratriptan	IN	02-Nov-2026	source-checked	2026-12-03
+natalizumab	1	exact	354770	natalizumab	IN	02-Nov-2026	source-checked	2026-12-03
+nateglinide	1	exact	274332	nateglinide	IN	02-Nov-2026	source-checked	2026-12-03
+nebivolol	1	exact	31555	nebivolol	IN	02-Nov-2026	source-checked	2026-12-03
+nefazodone	1	exact	31565	nefazodone	IN	02-Nov-2026	source-checked	2026-12-03
+neratinib	1	exact	1940643	neratinib	IN	02-Nov-2026	source-checked	2026-12-03
+nicardipine	1	exact	7396	nicardipine	IN	02-Nov-2026	source-checked	2026-12-03
+nifedipine	2	exact	7417	nifedipine	IN	02-Nov-2026	source-checked	2026-12-03
+nilotinib	1	exact	662281	nilotinib	IN	02-Nov-2026	source-checked	2026-12-03
+nilutamide	1	exact	31805	nilutamide	IN	02-Nov-2026	source-checked	2026-12-03
+nintedanib	1	exact	1592737	nintedanib	IN	02-Nov-2026	source-checked	2026-12-03
+nipocalimab	1	exact	2712693	nipocalimab	IN	02-Nov-2026	source-checked	2026-12-03
+niraparib	1	exact	1918231	niraparib	IN	02-Nov-2026	source-checked	2026-12-03
+niraparib/abiraterone	1	normalized	2645240	abiraterone / niraparib	MIN	02-Nov-2026	candidate	2026-12-03
+nirmatrelvir/ritonavir	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+nitroglycerin	1	exact	4917	nitroglycerin	IN	02-Nov-2026	source-checked	2026-12-03
+nivolumab	4	exact	1597876	nivolumab	IN	02-Nov-2026	source-checked	2026-12-03
+nivolumab/relatlimab	1	normalized	2596775	nivolumab / relatlimab	MIN	02-Nov-2026	candidate	2026-12-03
+no established approved disease-modifying agent in this draft	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+no established routine approved disease-modifying agent in this draft	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+no established routine disease-modifying drug	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+nortriptyline	2	exact	7531	nortriptyline	IN	02-Nov-2026	source-checked	2026-12-03
+not applicable	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+not routine first-line in current guideline context	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+nph insulin	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+nsaids	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+obinutuzumab	3	exact	974779	obinutuzumab	IN	02-Nov-2026	source-checked	2026-12-03
+ocrelizumab	1	exact	1876366	ocrelizumab	IN	02-Nov-2026	source-checked	2026-12-03
+ofatumumab	1	exact	712566	ofatumumab	IN	02-Nov-2026	source-checked	2026-12-03
+olanzapine	3	exact	61381	olanzapine	IN	02-Nov-2026	source-checked	2026-12-03
+olanzapine pamoate	1	exact	1294588	olanzapine pamoate	PIN	02-Nov-2026	source-checked	2026-12-03
+olanzapine/fluoxetine	2	normalized	611247	fluoxetine / olanzapine	MIN	02-Nov-2026	candidate	2026-12-03
+olaparib	4	exact	1597582	olaparib	IN	02-Nov-2026	source-checked	2026-12-03
+olmesartan	1	exact	321064	olmesartan	IN	02-Nov-2026	source-checked	2026-12-03
+olsalazine	1	exact	32385	olsalazine	IN	02-Nov-2026	source-checked	2026-12-03
+olutasidenib	1	exact	2623641	olutasidenib	IN	02-Nov-2026	source-checked	2026-12-03
+omaveloxolone (friedreich ataxia)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+omeprazole	1	exact	7646	omeprazole	IN	02-Nov-2026	source-checked	2026-12-03
+onabotulinumtoxina	1	exact	860189	onabotulinumtoxinA	PIN	02-Nov-2026	source-checked	2026-12-03
+ondansetron	1	exact	26225	ondansetron	IN	02-Nov-2026	source-checked	2026-12-03
+opicapone	1	exact	2362167	opicapone	IN	02-Nov-2026	source-checked	2026-12-03
+oral corticosteroids	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+oral iron	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+orlistat	1	exact	37925	orlistat	IN	02-Nov-2026	source-checked	2026-12-03
+oseltamivir	1	exact	260101	oseltamivir	IN	02-Nov-2026	source-checked	2026-12-03
+osimertinib	1	exact	1721560	osimertinib	IN	02-Nov-2026	source-checked	2026-12-03
+other ace inhibitors	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+other arbs	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+other beta blockers	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+other indicated antidepressants	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+other syndrome-specific agents	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+oxaliplatin	2	exact	32592	oxaliplatin	IN	02-Nov-2026	source-checked	2026-12-03
+oxazepam	1	exact	7781	oxazepam	IN	02-Nov-2026	source-checked	2026-12-03
+oxcarbazepine	2	exact	32624	oxcarbazepine	IN	02-Nov-2026	source-checked	2026-12-03
+oxybutynin	1	exact	32675	oxybutynin	IN	02-Nov-2026	source-checked	2026-12-03
+oxygen	1	exact	7806	oxygen	IN	02-Nov-2026	source-checked	2026-12-03
+oxytocin	1	exact	7824	oxytocin	IN	02-Nov-2026	source-checked	2026-12-03
+ozanimod	2	exact	2288236	ozanimod	IN	02-Nov-2026	source-checked	2026-12-03
+paclitaxel	3	exact	56946	paclitaxel	IN	02-Nov-2026	source-checked	2026-12-03
+palbociclib	1	exact	1601374	palbociclib	IN	02-Nov-2026	source-checked	2026-12-03
+paliperidone	2	exact	679314	paliperidone	IN	02-Nov-2026	source-checked	2026-12-03
+paliperidone palmitate	1	exact	858045	paliperidone palmitate	PIN	02-Nov-2026	source-checked	2026-12-03
+pancrelipase	2	exact	392491	amylase / lipase / protease	MIN	02-Nov-2026	source-checked	2026-12-03
+panitumumab	1	exact	263034	panitumumab	IN	02-Nov-2026	source-checked	2026-12-03
+pantoprazole	1	exact	40790	pantoprazole	IN	02-Nov-2026	source-checked	2026-12-03
+para-aminosalicylic acid	1	exact	7833	aminosalicylic acid	IN	02-Nov-2026	source-checked	2026-12-03
+paroxetine	4	exact	32937	paroxetine	IN	02-Nov-2026	source-checked	2026-12-03
+peginterferon alfa-2a	1	exact	120608	peginterferon alfa-2a	IN	02-Nov-2026	source-checked	2026-12-03
+peginterferon beta-1a	1	exact	1546168	peginterferon beta-1a	IN	02-Nov-2026	source-checked	2026-12-03
+pegvaliase	1	exact	2046360	pegvaliase	IN	02-Nov-2026	source-checked	2026-12-03
+pegylated liposomal doxorubicin	1	normalized	466523	doxorubicin hydrochloride liposome	PIN	02-Nov-2026	candidate	2026-12-03
+pembrolizumab	8	exact	1547545	pembrolizumab	IN	02-Nov-2026	source-checked	2026-12-03
+pemetrexed	1	exact	68446	pemetrexed	IN	02-Nov-2026	source-checked	2026-12-03
+penicillin	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+peramivir	1	exact	619693	peramivir	IN	02-Nov-2026	source-checked	2026-12-03
+perampanel	1	exact	1356552	perampanel	IN	02-Nov-2026	source-checked	2026-12-03
+perindopril	1	exact	54552	perindopril	IN	02-Nov-2026	source-checked	2026-12-03
+perphenazine	1	exact	8076	perphenazine	IN	02-Nov-2026	source-checked	2026-12-03
+pertuzumab	1	exact	1298944	pertuzumab	IN	02-Nov-2026	source-checked	2026-12-03
+phendimetrazine	1	exact	33272	phendimetrazine	IN	02-Nov-2026	source-checked	2026-12-03
+phenelzine	3	exact	8123	phenelzine	IN	02-Nov-2026	source-checked	2026-12-03
+phenobarbital	1	exact	8134	phenobarbital	IN	02-Nov-2026	source-checked	2026-12-03
+phentermine	1	exact	8152	phentermine	IN	02-Nov-2026	source-checked	2026-12-03
+phentermine/topiramate	1	exact	1302826	phentermine / topiramate	MIN	02-Nov-2026	source-checked	2026-12-03
+phenylalanine-restricted medical nutrition	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+phenytoin	1	exact	8183	phenytoin	IN	02-Nov-2026	source-checked	2026-12-03
+pilocarpine	1	exact	8328	pilocarpine	IN	02-Nov-2026	source-checked	2026-12-03
+pimavanserin	1	exact	1791685	pimavanserin	IN	02-Nov-2026	source-checked	2026-12-03
+pimecrolimus	1	exact	321952	pimecrolimus	IN	02-Nov-2026	source-checked	2026-12-03
+pimozide (historical/non-us schizophrenia context)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+pioglitazone	1	exact	33738	pioglitazone	IN	02-Nov-2026	source-checked	2026-12-03
+pirtobrutinib	1	exact	2629338	pirtobrutinib	IN	02-Nov-2026	source-checked	2026-12-03
+pitavastatin	1	exact	861634	pitavastatin	IN	02-Nov-2026	source-checked	2026-12-03
+pitolisant	1	exact	2197878	pitolisant	IN	02-Nov-2026	source-checked	2026-12-03
+podofilox	1	exact	8463	podofilox	IN	02-Nov-2026	source-checked	2026-12-03
+polatuzumab vedotin	1	exact	2174090	polatuzumab vedotin	IN	02-Nov-2026	source-checked	2026-12-03
+ponatinib	1	exact	1364347	ponatinib	IN	02-Nov-2026	source-checked	2026-12-03
+ponesimod	1	exact	2532300	ponesimod	IN	02-Nov-2026	source-checked	2026-12-03
+potassium iodide	1	exact	8597	potassium iodide	IN	02-Nov-2026	source-checked	2026-12-03
+potassium replacement	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+pralsetinib	1	exact	2394936	pralsetinib	IN	02-Nov-2026	source-checked	2026-12-03
+pramipexole	3	exact	746741	pramipexole	IN	02-Nov-2026	source-checked	2026-12-03
+pramlintide	1	exact	139953	pramlintide	IN	02-Nov-2026	source-checked	2026-12-03
+prasugrel	1	exact	613391	prasugrel	IN	02-Nov-2026	source-checked	2026-12-03
+pravastatin	1	exact	42463	pravastatin	IN	02-Nov-2026	source-checked	2026-12-03
+prazosin	2	exact	8629	prazosin	IN	02-Nov-2026	source-checked	2026-12-03
+prednisolone	3	exact	8638	prednisolone	IN	02-Nov-2026	source-checked	2026-12-03
+prednisone	14	exact	8640	prednisone	IN	02-Nov-2026	source-checked	2026-12-03
+pregabalin	4	exact	187832	pregabalin	IN	02-Nov-2026	source-checked	2026-12-03
+pretomanid	1	exact	2198359	pretomanid	IN	02-Nov-2026	source-checked	2026-12-03
+primaquine	1	exact	8687	primaquine	IN	02-Nov-2026	source-checked	2026-12-03
+primidone	1	exact	8691	primidone	IN	02-Nov-2026	source-checked	2026-12-03
+procainamide	1	exact	8700	procainamide	IN	02-Nov-2026	source-checked	2026-12-03
+propafenone	1	exact	8754	propafenone	IN	02-Nov-2026	source-checked	2026-12-03
+propranolol	5	exact	8787	propranolol	IN	02-Nov-2026	source-checked	2026-12-03
+propylthiouracil	1	exact	8794	propylthiouracil	IN	02-Nov-2026	source-checked	2026-12-03
+protriptyline	1	exact	8886	protriptyline	IN	02-Nov-2026	source-checked	2026-12-03
+pyrazinamide	1	exact	8987	pyrazinamide	IN	02-Nov-2026	source-checked	2026-12-03
+pyridostigmine	1	exact	9000	pyridostigmine	IN	02-Nov-2026	source-checked	2026-12-03
+pyridoxine	1	exact	684879	pyridoxine	IN	02-Nov-2026	source-checked	2026-12-03
+quetiapine	5	exact	51272	quetiapine	IN	02-Nov-2026	source-checked	2026-12-03
+quetiapine xr	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+quinapril	1	exact	35208	quinapril	IN	02-Nov-2026	source-checked	2026-12-03
+quinine	1	exact	9071	quinine	IN	02-Nov-2026	source-checked	2026-12-03
+quizartinib	1	exact	2643048	quizartinib	IN	02-Nov-2026	source-checked	2026-12-03
+radioactive iodine i-131	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+radium-223	1	normalized	1424174	radium chloride Ra-223	PIN	02-Nov-2026	candidate	2026-12-03
+raltegravir	1	exact	719872	raltegravir	IN	02-Nov-2026	source-checked	2026-12-03
+ramipril	1	exact	35296	ramipril	IN	02-Nov-2026	source-checked	2026-12-03
+ramucirumab	2	exact	1535922	ramucirumab	IN	02-Nov-2026	source-checked	2026-12-03
+ranolazine	1	exact	35829	ranolazine	IN	02-Nov-2026	source-checked	2026-12-03
+rasagiline	1	exact	134748	rasagiline	IN	02-Nov-2026	source-checked	2026-12-03
+ravulizumab	1	exact	2107301	ravulizumab	IN	02-Nov-2026	source-checked	2026-12-03
+reboxetine	1	exact	60842	reboxetine	IN	02-Nov-2026	source-checked	2026-12-03
+regorafenib	1	exact	1312397	regorafenib	IN	02-Nov-2026	source-checked	2026-12-03
+regular human insulin	1	normalized	253182	insulin, regular, human	IN	02-Nov-2026	candidate	2026-12-03
+relugolix	1	exact	2472778	relugolix	IN	02-Nov-2026	source-checked	2026-12-03
+remdesivir	1	exact	2284718	remdesivir	IN	02-Nov-2026	source-checked	2026-12-03
+repaglinide	1	exact	73044	repaglinide	IN	02-Nov-2026	source-checked	2026-12-03
+repotrectinib	1	exact	2670644	repotrectinib	IN	02-Nov-2026	source-checked	2026-12-03
+revumenib	1	exact	2698325	revumenib	IN	02-Nov-2026	source-checked	2026-12-03
+ribavirin	1	exact	9344	ribavirin	IN	02-Nov-2026	source-checked	2026-12-03
+ribociclib	1	exact	1873916	ribociclib	IN	02-Nov-2026	source-checked	2026-12-03
+riboflavin	1	exact	9346	riboflavin	IN	02-Nov-2026	source-checked	2026-12-03
+rifampin	1	exact	9384	rifampin	IN	02-Nov-2026	source-checked	2026-12-03
+rifapentine	1	exact	35617	rifapentine	IN	02-Nov-2026	source-checked	2026-12-03
+rilpivirine	1	exact	1102270	rilpivirine	IN	02-Nov-2026	source-checked	2026-12-03
+riluzole	2	exact	35623	riluzole	IN	02-Nov-2026	source-checked	2026-12-03
+rimegepant	1	exact	2282307	rimegepant	IN	02-Nov-2026	source-checked	2026-12-03
+riociguat	1	exact	1439816	riociguat	IN	02-Nov-2026	source-checked	2026-12-03
+risankizumab	4	exact	2166040	risankizumab	IN	02-Nov-2026	source-checked	2026-12-03
+risperidone	7	exact	35636	risperidone	IN	02-Nov-2026	source-checked	2026-12-03
+ritlecitinib	1	exact	2641595	ritlecitinib	IN	02-Nov-2026	source-checked	2026-12-03
+ritonavir	1	exact	85762	ritonavir	IN	02-Nov-2026	source-checked	2026-12-03
+rituximab	10	exact	121191	rituximab	IN	02-Nov-2026	source-checked	2026-12-03
+rivaroxaban	3	exact	1114195	rivaroxaban	IN	02-Nov-2026	source-checked	2026-12-03
+rivastigmine	2	exact	183379	rivastigmine	IN	02-Nov-2026	source-checked	2026-12-03
+rizatriptan	1	exact	88014	rizatriptan	IN	02-Nov-2026	source-checked	2026-12-03
+roflumilast	1	exact	1091836	roflumilast	IN	02-Nov-2026	source-checked	2026-12-03
+ropinirole	2	exact	72302	ropinirole	IN	02-Nov-2026	source-checked	2026-12-03
+rosiglitazone	1	exact	84108	rosiglitazone	IN	02-Nov-2026	source-checked	2026-12-03
+rosuvastatin	2	exact	301542	rosuvastatin	IN	02-Nov-2026	source-checked	2026-12-03
+rotigotine	2	exact	616739	rotigotine	IN	02-Nov-2026	source-checked	2026-12-03
+rozanolixizumab	1	exact	2642274	rozanolixizumab	IN	02-Nov-2026	source-checked	2026-12-03
+rucaparib	2	exact	1862579	rucaparib	IN	02-Nov-2026	source-checked	2026-12-03
+rufinamide	1	exact	69036	rufinamide	IN	02-Nov-2026	source-checked	2026-12-03
+ruxolitinib cream	1	other-tty	2570751	ruxolitinib Topical Cream	SCDF	02-Nov-2026	needs review	2026-12-03
+sacituzumab govitecan	1	exact	2360232	sacituzumab govitecan	PIN	02-Nov-2026	source-checked	2026-12-03
+sacubitril/valsartan	1	exact	1656339	sacubitril / valsartan	MIN	02-Nov-2026	source-checked	2026-12-03
+safinamide	1	exact	1922448	safinamide	IN	02-Nov-2026	source-checked	2026-12-03
+salicylic acid	1	exact	9525	salicylic acid	IN	02-Nov-2026	source-checked	2026-12-03
+saliva substitutes	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+sapropterin	1	exact	753340	sapropterin	IN	02-Nov-2026	source-checked	2026-12-03
+sarilumab	1	exact	1923319	sarilumab	IN	02-Nov-2026	source-checked	2026-12-03
+saxagliptin	1	exact	857974	saxagliptin	IN	02-Nov-2026	source-checked	2026-12-03
+secukinumab	3	exact	1599788	secukinumab	IN	02-Nov-2026	source-checked	2026-12-03
+selected analgesics	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected antibiotics	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected antipsychotics	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected iv iron	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected opioids	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected rituximab or eculizumab	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selected symptom-specific agents	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selegiline	1	exact	9639	selegiline	IN	02-Nov-2026	source-checked	2026-12-03
+selegiline transdermal	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+selexipag	1	exact	1729002	selexipag	IN	02-Nov-2026	source-checked	2026-12-03
+selpercatinib	1	exact	2370147	selpercatinib	IN	02-Nov-2026	source-checked	2026-12-03
+semaglutide	2	exact	1991302	semaglutide	IN	02-Nov-2026	source-checked	2026-12-03
+sepiapterin	1	exact	2723056	sepiapterin	IN	02-Nov-2026	source-checked	2026-12-03
+serdexmethylphenidate/dexmethylphenidate	1	normalized	2562192	dexmethylphenidate / serdexmethylphenidate	MIN	02-Nov-2026	candidate	2026-12-03
+sertraline	9	exact	36437	sertraline	IN	02-Nov-2026	source-checked	2026-12-03
+setmelanotide	1	exact	2469247	setmelanotide	IN	02-Nov-2026	source-checked	2026-12-03
+sglt2 inhibitors	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+sildenafil	1	exact	136411	sildenafil	IN	02-Nov-2026	source-checked	2026-12-03
+simvastatin	1	exact	36567	simvastatin	IN	02-Nov-2026	source-checked	2026-12-03
+sinecatechins	1	exact	753346	sinecatechins	IN	02-Nov-2026	source-checked	2026-12-03
+siponimod	1	exact	2121085	siponimod	IN	02-Nov-2026	source-checked	2026-12-03
+sipuleucel-t	1	exact	997261	sipuleucel-T	IN	02-Nov-2026	source-checked	2026-12-03
+sitagliptin	1	exact	593411	sitagliptin	IN	02-Nov-2026	source-checked	2026-12-03
+sodium oxybate	1	exact	9899	sodium oxybate	PIN	02-Nov-2026	source-checked	2026-12-03
+sodium phenylbutyrate/taurursodiol	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+sofosbuvir/velpatasvir	1	exact	1799211	sofosbuvir / velpatasvir	MIN	02-Nov-2026	source-checked	2026-12-03
+sofosbuvir/velpatasvir/voxilaprevir	1	exact	1939328	sofosbuvir / velpatasvir / voxilaprevir	MIN	02-Nov-2026	source-checked	2026-12-03
+solriamfetol	1	exact	2121751	solriamfetol	IN	02-Nov-2026	source-checked	2026-12-03
+sotalol	1	exact	9947	sotalol	IN	02-Nov-2026	source-checked	2026-12-03
+sotatercept	1	exact	2678930	sotatercept	IN	02-Nov-2026	source-checked	2026-12-03
+sotorasib	2	exact	2550714	sotorasib	IN	02-Nov-2026	source-checked	2026-12-03
+spesolimab	1	exact	2610417	spesolimab	IN	02-Nov-2026	source-checked	2026-12-03
+spironolactone	2	exact	9997	spironolactone	IN	02-Nov-2026	source-checked	2026-12-03
+squaric acid dibutyl ester	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+statins	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+stiripentol	1	exact	2054968	stiripentol	IN	02-Nov-2026	source-checked	2026-12-03
+sulfasalazine	5	exact	9524	sulfasalazine	IN	02-Nov-2026	source-checked	2026-12-03
+sumatriptan	1	exact	37418	sumatriptan	IN	02-Nov-2026	source-checked	2026-12-03
+symptom-specific agents	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+symptom-specific therapies	2	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+tacrolimus	4	exact	42316	tacrolimus	IN	02-Nov-2026	source-checked	2026-12-03
+tadalafil	1	exact	358263	tadalafil	IN	02-Nov-2026	source-checked	2026-12-03
+tafamidis	1	exact	1545063	tafamidis	IN	02-Nov-2026	source-checked	2026-12-03
+tafasitamab	1	exact	2387211	tafasitamab	IN	02-Nov-2026	source-checked	2026-12-03
+tafenoquine	1	exact	2054023	tafenoquine	IN	02-Nov-2026	source-checked	2026-12-03
+talazoparib	2	exact	2099704	talazoparib	IN	02-Nov-2026	source-checked	2026-12-03
+talimogene laherparepvec	1	exact	1721264	talimogene laherparepvec	PIN	02-Nov-2026	source-checked	2026-12-03
+tamoxifen	3	exact	10324	tamoxifen	IN	02-Nov-2026	source-checked	2026-12-03
+tapinarof	1	exact	2602286	tapinarof	IN	02-Nov-2026	source-checked	2026-12-03
+tarlatamab	1	exact	2682954	tarlatamab	IN	02-Nov-2026	source-checked	2026-12-03
+tazarotene	1	exact	83947	tazarotene	IN	02-Nov-2026	source-checked	2026-12-03
+tazemetostat	1	exact	2274378	tazemetostat	IN	02-Nov-2026	source-checked	2026-12-03
+tebentafusp	1	exact	2590743	tebentafusp	IN	02-Nov-2026	source-checked	2026-12-03
+telbivudine	1	exact	474128	telbivudine	IN	02-Nov-2026	source-checked	2026-12-03
+telmisartan	1	exact	73494	telmisartan	IN	02-Nov-2026	source-checked	2026-12-03
+temozolomide	1	exact	37776	temozolomide	IN	02-Nov-2026	source-checked	2026-12-03
+tenofovir alafenamide	2	exact	1721603	tenofovir alafenamide	IN	02-Nov-2026	source-checked	2026-12-03
+tenofovir disoproxil	2	exact	300195	tenofovir disoproxil	IN	02-Nov-2026	source-checked	2026-12-03
+teplizumab	1	exact	2621880	teplizumab	IN	02-Nov-2026	source-checked	2026-12-03
+tepotinib	1	exact	2477103	tepotinib	IN	02-Nov-2026	source-checked	2026-12-03
+teprotumumab	1	exact	2274803	teprotumumab	IN	02-Nov-2026	source-checked	2026-12-03
+terazosin	1	exact	37798	terazosin	IN	02-Nov-2026	source-checked	2026-12-03
+teriflunomide	1	exact	1310520	teriflunomide	IN	02-Nov-2026	source-checked	2026-12-03
+tetrabenazine	1	exact	10390	tetrabenazine	IN	02-Nov-2026	source-checked	2026-12-03
+tezacaftor/ivacaftor	1	normalized	1996267	ivacaftor / tezacaftor	MIN	02-Nov-2026	candidate	2026-12-03
+thiamine	1	exact	10454	thiamine	IN	02-Nov-2026	source-checked	2026-12-03
+thioridazine	1	exact	10502	thioridazine	IN	02-Nov-2026	source-checked	2026-12-03
+thiothixene	1	exact	10510	thiothixene	IN	02-Nov-2026	source-checked	2026-12-03
+tiagabine	2	exact	31914	tiagabine	IN	02-Nov-2026	source-checked	2026-12-03
+tianeptine	1	exact	38252	tianeptine	IN	02-Nov-2026	source-checked	2026-12-03
+ticagrelor	1	exact	1116632	ticagrelor	IN	02-Nov-2026	source-checked	2026-12-03
+tildrakizumab	1	exact	2053436	tildrakizumab	IN	02-Nov-2026	source-checked	2026-12-03
+tirzepatide	2	exact	2601723	tirzepatide	IN	02-Nov-2026	source-checked	2026-12-03
+tisagenlecleucel	2	exact	1986438	tisagenlecleucel	IN	02-Nov-2026	source-checked	2026-12-03
+tizanidine	2	exact	57258	tizanidine	IN	02-Nov-2026	source-checked	2026-12-03
+tocilizumab	5	exact	612865	tocilizumab	IN	02-Nov-2026	source-checked	2026-12-03
+tofacitinib	4	exact	1357536	tofacitinib	IN	02-Nov-2026	source-checked	2026-12-03
+tofersen	1	exact	2634995	tofersen	IN	02-Nov-2026	source-checked	2026-12-03
+tolcapone	1	exact	72937	tolcapone	IN	02-Nov-2026	source-checked	2026-12-03
+topical corticosteroids	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+topical tacrolimus	1	other-tty	1164204	tacrolimus Topical Product	SCDG	02-Nov-2026	needs review	2026-12-03
+topiramate	4	exact	38404	topiramate	IN	02-Nov-2026	source-checked	2026-12-03
+topotecan	2	exact	57308	topotecan	IN	02-Nov-2026	source-checked	2026-12-03
+torsemide	2	exact	38413	torsemide	IN	02-Nov-2026	source-checked	2026-12-03
+trametinib	3	exact	1425099	trametinib	IN	02-Nov-2026	source-checked	2026-12-03
+trandolapril	1	exact	38454	trandolapril	IN	02-Nov-2026	source-checked	2026-12-03
+tranylcypromine	2	exact	10734	tranylcypromine	IN	02-Nov-2026	source-checked	2026-12-03
+trastuzumab	2	exact	224905	trastuzumab	IN	02-Nov-2026	source-checked	2026-12-03
+trastuzumab deruxtecan	2	exact	2267582	trastuzumab deruxtecan	PIN	02-Nov-2026	source-checked	2026-12-03
+trastuzumab emtansine	1	exact	1371041	ado-trastuzumab emtansine	PIN	02-Nov-2026	source-checked	2026-12-03
+trazodone	2	exact	10737	trazodone	IN	02-Nov-2026	source-checked	2026-12-03
+treprostinil	1	exact	343048	treprostinil	IN	02-Nov-2026	source-checked	2026-12-03
+tretinoin	1	exact	10753	tretinoin	IN	02-Nov-2026	source-checked	2026-12-03
+triamcinolone	2	exact	10759	triamcinolone	IN	02-Nov-2026	source-checked	2026-12-03
+triamterene	1	exact	10763	triamterene	IN	02-Nov-2026	source-checked	2026-12-03
+trichloroacetic acid	1	exact	10773	trichloroacetic acid	PIN	02-Nov-2026	source-checked	2026-12-03
+trifluoperazine	1	exact	10800	trifluoperazine	IN	02-Nov-2026	source-checked	2026-12-03
+trifluridine/tipiracil	1	exact	1670310	tipiracil / trifluridine	MIN	02-Nov-2026	source-checked	2026-12-03
+triglyceride-lowering agents	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+trihexyphenidyl	2	exact	10811	trihexyphenidyl	IN	02-Nov-2026	source-checked	2026-12-03
+trimipramine	1	exact	10834	trimipramine	IN	02-Nov-2026	source-checked	2026-12-03
+triptorelin	1	exact	38782	triptorelin	IN	02-Nov-2026	source-checked	2026-12-03
+tucatinib	2	exact	2361285	tucatinib	IN	02-Nov-2026	source-checked	2026-12-03
+ublituximab	1	exact	2626349	ublituximab	IN	02-Nov-2026	source-checked	2026-12-03
+ubrogepant	1	exact	2268216	ubrogepant	IN	02-Nov-2026	source-checked	2026-12-03
+unfractionated heparin	1	exact	5224	heparin	IN	02-Nov-2026	source-checked	2026-12-03
+upadacitinib	5	exact	2196092	upadacitinib	IN	02-Nov-2026	source-checked	2026-12-03
+ustekinumab	4	exact	847083	ustekinumab	IN	02-Nov-2026	source-checked	2026-12-03
+valbenazine	2	exact	1918219	valbenazine	IN	02-Nov-2026	source-checked	2026-12-03
+valproate	5	exact	40254	valproate	IN	02-Nov-2026	source-checked	2026-12-03
+valsartan	2	exact	69749	valsartan	IN	02-Nov-2026	source-checked	2026-12-03
+vamorolone	1	exact	2669799	vamorolone	IN	02-Nov-2026	source-checked	2026-12-03
+vanzacaftor/tezacaftor/deutivacaftor	1	normalized	2701434	deutivacaftor / tezacaftor / vanzacaftor	MIN	02-Nov-2026	candidate	2026-12-03
+varenicline nasal spray	1	other-tty	2572364	varenicline Nasal Spray	SCDF	02-Nov-2026	needs review	2026-12-03
+vedolizumab	2	exact	1538097	vedolizumab	IN	02-Nov-2026	source-checked	2026-12-03
+vemurafenib	1	exact	1147220	vemurafenib	IN	02-Nov-2026	source-checked	2026-12-03
+venetoclax	1	exact	1747556	venetoclax	IN	02-Nov-2026	source-checked	2026-12-03
+venlafaxine	5	exact	39786	venlafaxine	IN	02-Nov-2026	source-checked	2026-12-03
+venlafaxine xr	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+verapamil	4	exact	11170	verapamil	IN	02-Nov-2026	source-checked	2026-12-03
+vericiguat	1	exact	2475830	vericiguat	IN	02-Nov-2026	source-checked	2026-12-03
+vigabatrin	1	exact	14851	vigabatrin	IN	02-Nov-2026	source-checked	2026-12-03
+vilazodone	1	exact	1086769	vilazodone	IN	02-Nov-2026	source-checked	2026-12-03
+viloxazine er	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+viltolarsen	1	exact	2389840	viltolarsen	IN	02-Nov-2026	source-checked	2026-12-03
+vinblastine	1	exact	11198	vinblastine	IN	02-Nov-2026	source-checked	2026-12-03
+vincristine	2	exact	11202	vincristine	IN	02-Nov-2026	source-checked	2026-12-03
+vinorelbine	1	exact	39541	vinorelbine	IN	02-Nov-2026	source-checked	2026-12-03
+vitamin b12	1	exact	11248	vitamin B12	IN	02-Nov-2026	source-checked	2026-12-03
+vitamin d	1	exact	11253	vitamin D	IN	02-Nov-2026	source-checked	2026-12-03
+vitamin e (deficiency)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+voclosporin	1	exact	2475166	voclosporin	IN	02-Nov-2026	source-checked	2026-12-03
+vortioxetine	2	exact	1455099	vortioxetine	IN	02-Nov-2026	source-checked	2026-12-03
+voxelotor (withdrawn)	1	none	NA	NA	NA	02-Nov-2026	needs review	2026-12-03
+vutrisiran	1	exact	2604578	vutrisiran	IN	02-Nov-2026	source-checked	2026-12-03
+warfarin	2	exact	11289	warfarin	IN	02-Nov-2026	source-checked	2026-12-03
+xanomeline/trospium	1	normalized	2694836	trospium / xanomeline	MIN	02-Nov-2026	candidate	2026-12-03
+zanamivir	1	exact	69722	zanamivir	IN	02-Nov-2026	source-checked	2026-12-03
+zanubrutinib	1	exact	2262435	zanubrutinib	IN	02-Nov-2026	source-checked	2026-12-03
+zavegepant	1	exact	2637955	zavegepant	IN	02-Nov-2026	source-checked	2026-12-03
+zidovudine	1	exact	11413	zidovudine	IN	02-Nov-2026	source-checked	2026-12-03
+zilucoplan	1	exact	2672489	zilucoplan	IN	02-Nov-2026	source-checked	2026-12-03
+ziprasidone	2	exact	115698	ziprasidone	IN	02-Nov-2026	source-checked	2026-12-03
+zolmitriptan	1	exact	135775	zolmitriptan	IN	02-Nov-2026	source-checked	2026-12-03
+zonisamide	1	exact	39998	zonisamide	IN	02-Nov-2026	source-checked	2026-12-03
+zuranolone	1	exact	2669905	zuranolone	IN	02-Nov-2026	source-checked	2026-12-03

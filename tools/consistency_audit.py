@@ -31,7 +31,7 @@ def main():
     profiles = sorted(p.stem for p in (ROOT / "genes").glob("*.md") if p.stem.islower())
     meds = md_table_rows(ROOT / "medications/REGISTRY.md", "Source mention")
     med_profiles = sorted(p.stem for p in (ROOT / "medications").glob("*.md")
-                          if p.stem not in {"REGISTRY", "PROFILE_STANDARD", "mentions-a", "mentions-b"})
+                          if p.stem.islower() and not p.stem.startswith("mentions-"))
     catalogs = sorted((ROOT / "pharmacology/disease-catalogs").glob("*.md"))
     linked_profiles = {Path(t).stem for r in genes for t in LINK_RE.findall(r[3])}
     unlinked = [g for g in profiles if g not in linked_profiles]
