@@ -60,3 +60,12 @@ See [LICENSE](LICENSE) for repository licensing; external datasets retain their 
 - [cacna1c ](genes/cacna1c.md)
 - [grin2a ](genes/grin2a.md)
 
+
+## Batch 7: psychiatric and neurodevelopmental conditions
+
+- [ADHD](psychiatry/adhd.md)
+- [OCD](psychiatry/ocd.md)
+- [PTSD](psychiatry/ptsd.md)
+- [ANXIETY](psychiatry/anxiety.md)
+- [AUTISM](psychiatry/autism.md)
+- [Gene registry: 82 genes](genes/REGISTRY.md)
