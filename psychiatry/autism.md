@@ -17,3 +17,6 @@ Distinguish common polygenic susceptibility from rare high-impact variants. Inte
 - [Satterstrom et al. 2020](https://doi.org/10.1016/j.cell.2019.12.036)
 - [ClinGen](https://clinicalgenome.org/)
 - [NIMH autism](https://www.nimh.nih.gov/health/topics/autism-spectrum-disorders-asd)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/autism.md) for symptom-specific treatments and evidence limitations.
