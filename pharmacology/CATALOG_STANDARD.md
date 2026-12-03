@@ -38,3 +38,8 @@ All eight psychiatric medication inventories are now linked from their disease c
 ## Repository-wide medication inventory status
 
 All 34 disease chapters now have linked initial medication catalogs (8 psychiatric, 21 autoimmune/immune-mediated, 5 neurological). No catalog has completed individual regulatory label and claim-level guideline reconciliation. Next: normalized individual medication records, safety, identifiers and centralized registry.
+
+## Batches 47–62: starter expansion
+
+257 Markdown documents; 74 disease catalogs; 838 literal medication mentions; 372 gene candidate rows. Added 28 disease chapters with linked medication inventories and 12 omics chapters. All are starter drafts, not exhaustive or claim-level audited. Earlier integration and normalization remain open.
+
