@@ -28,3 +28,14 @@
 | [CPIC](https://cpicpgx.org/) | Gene-drug guidelines |
 | [PharmVar](https://www.pharmvar.org/) | Pharmacogene alleles |
 | [PubMed](https://pubmed.ncbi.nlm.nih.gov/) | Literature |
+
+## Expansion status
+
+- [x] Standard genetic code, expression and brain biology introductory chapters
+- [x] Dopamine, serotonin, glutamate and GABA pathway chapters
+- [x] Initial bipolar disorder and depression chapters
+- [x] Initial antipsychotic and antidepressant pharmacology chapters
+- [x] Seven starter gene profiles
+- [ ] Verify transcript accessions, variant annotations and source-specific evidence
+- [ ] Update historical GWAS benchmarks with newer literature
+- [ ] Add remaining psychiatric disorders and drug classes
