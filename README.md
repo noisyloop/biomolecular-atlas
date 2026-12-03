@@ -8,14 +8,14 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 87 |
+| Markdown documents | 92 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
-| Pharmacology | 6 chapters |
-| Gene registry | 162 genes |
+| Pharmacology | 7 chapters |
+| Gene registry | 179 genes |
 | Individual gene profiles | 19 starter profiles |
-| Registry-only genes | 143 |
+| Registry-only genes | 160 |
 | Research batches | 1–30 initial content delivered |
 | Scientific validation | In progress |
 
@@ -66,7 +66,7 @@ Start with molecular biology, then learn brain signaling, disease genetics, medi
 
 ### 5. Gene atlas
 
-The [complete gene registry](genes/REGISTRY.md) accounts for 162 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
+The [complete gene registry](genes/REGISTRY.md) accounts for 179 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
 
 | Individual profile | Focus |
 |---|---|
@@ -78,7 +78,7 @@ The [complete gene registry](genes/REGISTRY.md) accounts for 162 genes across ne
 | [CACNA1C](genes/cacna1c.md) | Calcium channels |
 | [GRIN2A](genes/grin2a.md) | NMDA receptor |
 
-The remaining 143 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
+The remaining 160 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
 
 ## Research roadmap
 
@@ -121,7 +121,8 @@ biomolecular-atlas/
 ├── clinical/
 ├── autoimmune/
 ├── immunology/
-└── neuroimmunology/
+├── neuroimmunology/
+└── neurology/
 ```
 
 ## Research standards and limitations
@@ -243,4 +244,12 @@ All batches have initial coverage; comprehensive source verification, transcript
 
 ## Next expansion
 
-Neurological, metabolic, cardiovascular, oncology, rare genetic and infectious disease modules are planned, alongside evidence validation.
+Neurological initial chapters are delivered; metabolic, cardiovascular, oncology, rare genetic and infectious disease modules are planned, alongside evidence validation.
+
+## Neurological diseases
+
+- [als](neurology/als.md)
+- [alzheimer disease](neurology/alzheimer-disease.md)
+- [epilepsy](neurology/epilepsy.md)
+- [huntington disease](neurology/huntington-disease.md)
+- [parkinson disease](neurology/parkinson-disease.md)
