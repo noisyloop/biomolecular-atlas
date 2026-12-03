@@ -16,3 +16,6 @@ Separate childhood and adult ascertainment, symptom dimensions, comorbidity and 
 - [Demontis et al., 2023, PMID 36702997](https://pubmed.ncbi.nlm.nih.gov/36702997/)
 - [CPIC atomoxetine guideline](https://doi.org/10.1002/cpt.1409)
 - [NIMH ADHD](https://www.nimh.nih.gov/health/topics/attention-deficit-hyperactivity-disorder-adhd)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/adhd.md) for disease-specific treatment roles, molecular targets and evidence limitations.
