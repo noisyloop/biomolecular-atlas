@@ -21,3 +21,9 @@ Record DOI/PMID, database release, retrieval date, license and review status. Pr
 - [GWAS Catalog](https://www.ebi.ac.uk/gwas/)
 - [CPIC](https://cpicpgx.org/guidelines/)
 - [PRISMA](https://www.prisma-statement.org/) for formal systematic reviews
+
+## Disease medication coverage
+
+- [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
+- [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
+- All 33 other existing disease chapters require comprehensive medication catalogs; future chapters must include catalog coverage and explicit verification status.
