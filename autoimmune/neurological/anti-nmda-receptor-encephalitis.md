@@ -15,3 +15,6 @@ For evidence extraction, distinguish susceptibility variants, autoantigens, biom
 - [Disease overview or classification source](https://doi.org/10.1016/S1474-4422(16)00069-0)
 - [GWAS Catalog](https://www.ebi.ac.uk/gwas/)
 - [DailyMed](https://dailymed.nlm.nih.gov/)
+
+## Medication inventory
+See the [expanded medication catalog](../../pharmacology/disease-catalogs/anti-nmda-receptor-encephalitis.md) for treatment roles and molecular mechanisms; verification pending.
