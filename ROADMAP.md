@@ -39,3 +39,10 @@
 - [ ] Verify transcript accessions, variant annotations and source-specific evidence
 - [ ] Update historical GWAS benchmarks with newer literature
 - [ ] Add remaining psychiatric disorders and drug classes
+
+## Batch 7
+
+- [x] ADHD, OCD, PTSD, anxiety and autism introductory research chapters
+- [x] Registry accounting for all previously planned additional genes (82 total including earlier profiles and new candidates)
+- [ ] Individual profiles and claim-specific evidence verification for registry-only genes
+- [ ] Extract primary GWAS supplements and variant-level statistics
