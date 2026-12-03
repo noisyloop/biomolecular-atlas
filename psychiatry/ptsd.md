@@ -17,3 +17,6 @@ Distinguish trauma-exposed controls from population controls, trauma type, timin
 - [PTSD GWAS, Nature Genetics 2024](https://doi.org/10.1038/s41588-024-01707-9)
 - [NIMH PTSD](https://www.nimh.nih.gov/health/topics/post-traumatic-stress-disorder-ptsd)
 - [DailyMed](https://dailymed.nlm.nih.gov/)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/ptsd.md) for disease-specific treatment roles, molecular targets and evidence limitations.
