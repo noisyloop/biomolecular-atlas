@@ -1,71 +1,141 @@
 # BioMolecular Atlas
 
-A structured, evidence-based biomedical knowledge base integrating genomics and more.
+A structured, evidence-based biomedical knowledge base integrating genomics, transcriptomics, proteomics, biological pathways, disease mechanisms and pharmacogenomics.
 
-Learn how DNA, RNA, proteins, biological pathways, psychiatric disorders and medications relate, from basic concepts to advanced research.
+**Current focus:** psychiatric and neurodevelopmental research. Autoimmune research is a future module.
 
-## Start here
+## Project status
 
-1. [Molecular biology and genetic codes](foundations/molecular-biology.md)
-2. [Psychiatric genetics and medications](psychiatry/gene-drug-disorder.md)
-3. [Research methodology and evidence](METHODOLOGY.md)
-4. [Research roadmap and database registry](ROADMAP.md)
+| Area | Current coverage |
+|---|---|
+| Markdown documents | 32 |
+| Molecular and neurological foundations | 6 chapters |
+| Biological pathways | 4 chapters |
+| Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 1 overview |
+| Pharmacology | 2 chapters |
+| Gene registry | 82 genes |
+| Individual gene profiles | 7 starter profiles |
+| Registry-only genes | 75 |
+| Research batches | 1–7 initial content delivered |
+| Scientific validation | In progress |
 
-## Further reading
+Counts reflect the repository inventory at this update. Registry inclusion is not evidence validation.
 
-- [DNA, RNA and proteins](foundations/dna-rna-proteins.md)
-- [Inheritance and genetic variants](foundations/inheritance-and-variants.md)
-- [Schizophrenia: genetics and molecular biology](psychiatry/schizophrenia.md)
+## Learning path
 
-## Approach
+Start with molecular biology, then learn brain signaling, disease genetics, medication mechanisms and advanced molecular research. Chapters progress from basics to intermediate and advanced topics.
 
-Markdown is the canonical format. Consistent headings, tables and identifiers will support future Python exports to CSV, JSON and databases. Psychiatry is the initial focus; autoimmune research is deferred.
+### 1. Molecular and neurological foundations
 
-This is educational research, not a diagnostic or prescribing tool. Do not upload personal genomic or medical records to this public repository.
+| Chapter | Topics |
+|---|---|
+| [Molecular biology](foundations/molecular-biology.md) | Genes, variants and biological identifiers |
+| [DNA, RNA and proteins](foundations/dna-rna-proteins.md) | Transcription, translation and RNA types |
+| [Genetic code](foundations/genetic-code.md) | All 64 standard RNA codons |
+| [Inheritance and variants](foundations/inheritance-and-variants.md) | SNPs, CNVs, haplotypes and nomenclature |
+| [Gene expression](foundations/gene-expression.md) | RNA-seq, epigenetics and eQTLs |
+| [Brain biology](foundations/brain-biology.md) | Brain regions, neurons and glia |
 
-See [LICENSE](LICENSE) for repository licensing; external datasets retain their own terms.
+### 2. Biological pathways
 
-## Expanded chapters
+| Chapter | Topics |
+|---|---|
+| [Neurotransmitters](pathways/neurotransmitters.md) | Receptors, enzymes and transporters |
+| [Dopamine](pathways/dopamine.md) | Synthesis, signaling and metabolism |
+| [Serotonin](pathways/serotonin.md) | Receptor signaling and medication targets |
+| [Glutamate and GABA](pathways/glutamate-gaba.md) | Excitatory and inhibitory signaling |
 
-### foundations
+### 3. Psychiatric and neurodevelopmental research
 
-- [genetic-code ](foundations/genetic-code.md)
-- [gene-expression ](foundations/gene-expression.md)
-- [brain-biology ](foundations/brain-biology.md)
+| Chapter | Topics |
+|---|---|
+| [Gene–drug–disorder overview](psychiatry/gene-drug-disorder.md) | Disease associations versus drug targets and metabolism |
+| [Schizophrenia](psychiatry/schizophrenia.md) | Common and rare variants, synaptic biology |
+| [Bipolar disorder](psychiatry/bipolar-disorder.md) | Polygenic susceptibility and lithium research |
+| [Depression](psychiatry/depression.md) | Genetic architecture and candidate-gene limitations |
+| [ADHD](psychiatry/adhd.md) | Neurodevelopment and catecholamine pharmacology |
+| [OCD](psychiatry/ocd.md) | Genetic loci, circuits and RNA modification |
+| [PTSD](psychiatry/ptsd.md) | Trauma, stress regulation and genetic susceptibility |
+| [Anxiety disorders](psychiatry/anxiety.md) | Stress signaling, GABA and serotonin |
+| [Autism](psychiatry/autism.md) | Neurodevelopment, rare variants and CNVs |
 
-### pathways
+### 4. Pharmacology
 
-- [neurotransmitters ](pathways/neurotransmitters.md)
-- [dopamine ](pathways/dopamine.md)
-- [serotonin ](pathways/serotonin.md)
-- [glutamate-gaba ](pathways/glutamate-gaba.md)
+- [Antipsychotics](pharmacology/antipsychotics.md): receptor actions, metabolism and safety.
+- [Antidepressants](pharmacology/antidepressants.md): medication classes, mechanisms and pharmacogenomics.
 
-### psychiatry
+### 5. Gene atlas
 
-- [bipolar-disorder ](psychiatry/bipolar-disorder.md)
-- [depression ](psychiatry/depression.md)
+The [complete gene registry](genes/REGISTRY.md) accounts for 82 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
 
-### pharmacology
+| Individual profile | Focus |
+|---|---|
+| [COMT](genes/comt.md) | Catecholamine metabolism |
+| [DRD2](genes/drd2.md) | Dopamine receptor |
+| [SLC6A4](genes/slc6a4.md) | Serotonin transporter |
+| [CYP2C19](genes/cyp2c19.md) | Drug metabolism |
+| [BDNF](genes/bdnf.md) | Neurotrophic signaling |
+| [CACNA1C](genes/cacna1c.md) | Calcium channels |
+| [GRIN2A](genes/grin2a.md) | NMDA receptor |
 
-- [antipsychotics ](pharmacology/antipsychotics.md)
-- [antidepressants ](pharmacology/antidepressants.md)
+The remaining 75 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
 
-### genes
+## Research roadmap
 
-- [comt ](genes/comt.md)
-- [drd2 ](genes/drd2.md)
-- [slc6a4 ](genes/slc6a4.md)
-- [cyp2c19 ](genes/cyp2c19.md)
-- [bdnf ](genes/bdnf.md)
-- [cacna1c ](genes/cacna1c.md)
-- [grin2a ](genes/grin2a.md)
+| Batch | Scope | Status |
+|---|---|---|
+| 1–2 | Project foundation, inheritance and schizophrenia | Initial chapters |
+| 3 | Genetic code, expression and brain biology | Initial chapters |
+| 4 | Neurotransmitters and signaling | Initial chapters |
+| 5 | Bipolar disorder, depression and pharmacology | Initial chapters |
+| 6 | Individual gene profiles | 7 starter profiles |
+| 7 | ADHD, OCD, PTSD, anxiety, autism and gene inventory | Initial chapters and registry |
+| 8 | Stimulants, anxiolytics, mood stabilizers and anticonvulsants | Planned |
+| 9 | CYP enzymes, HLA alleles and pharmacogenomics | Planned |
+| 10 | Transcriptomics and versioned RNA accessions | Planned |
+| 11 | Proteomics and molecular binding | Planned |
+| 12 | Variant catalog and HGVS | Planned |
+| 13 | Advanced signaling pathways | Planned |
+| 14 | Clinical evidence and biomarkers | Planned |
+| 15 | Computational genetics | Planned |
+| 16 | Cross-disorder integration and validation | Planned |
 
+See [ROADMAP.md](ROADMAP.md) for detailed milestones. Additional psychiatric conditions and autoimmune research remain future work.
 
-## Batch 7: psychiatric and neurodevelopmental conditions
+## Repository structure
 
-- [ADHD](psychiatry/adhd.md)
-- [OCD](psychiatry/ocd.md)
-- [PTSD](psychiatry/ptsd.md)
-- [ANXIETY](psychiatry/anxiety.md)
-- [AUTISM](psychiatry/autism.md)
-- [Gene registry: 82 genes](genes/REGISTRY.md)
+```text
+biomolecular-atlas/
+├── README.md
+├── METHODOLOGY.md
+├── ROADMAP.md
+├── LICENSE
+├── foundations/    # 6 chapters
+├── pathways/       # 4 chapters
+├── psychiatry/     # 9 chapters
+├── pharmacology/   # 2 chapters
+└── genes/          # Registry + 7 profiles
+```
+
+## Research standards and limitations
+
+See [METHODOLOGY.md](METHODOLOGY.md) for evidence, identifiers and reproducibility conventions. Distinguish disease associations, molecular functions, expression findings, drug targets, metabolism and clinical actionability. Preserve conflicting and negative results. Current chapters are introductory research drafts, not exhaustive systematic reviews; transcript accessions, variant-level statistics and references still need comprehensive verification.
+
+## Data strategy
+
+Markdown is the canonical format. Use consistent headings, identifiers and tables for future Python validation and export to CSV, JSON, SQLite and knowledge graphs. No software dependencies are currently required.
+
+## Maintenance checklist
+
+Every research batch must update this README and the roadmap before it is considered delivered:
+
+- Index every new or renamed research document with a working relative link.
+- Reconcile document and gene counts against the actual repository inventory.
+- Update batch status and distinguish initial coverage from scientific validation.
+- Update gene registry/profile status when applicable.
+- Record outstanding evidence gaps and the next research priorities.
+- Check local links and preserve the existing license.
+
+## Scope and license
+
+Educational research only, not a diagnostic or prescribing tool. Do not upload personal genomic or medical records to this public repository. See [LICENSE](LICENSE); external datasets retain their own terms.
