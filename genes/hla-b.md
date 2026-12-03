@@ -1,0 +1,16 @@
+# HLA-B
+## Basics
+HLA-B*15:02 carbamazepine and oxcarbazepine severe skin reaction risk; drug-specific guidance.
+## Intermediate
+| Identifier | Value |
+|---|---|
+| NCBI Gene | 3106 |
+| UniProt | P01889 |
+| Example rsID | NA |
+| Versioned transcript | Pending verification |
+## Advanced
+Distinguish molecular action from disease association and clinical actionability. Record assay, allele definition, phenotype and source-specific evidence. Identifier and variant annotations are starter records pending independent verification.
+## References
+- [NCBI Gene](https://www.ncbi.nlm.nih.gov/gene/3106)
+- [UniProt](https://www.uniprot.org/uniprotkb/P01889/entry)
+- [Research or guideline source](https://doi.org/10.1002/cpt.1004)
