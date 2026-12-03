@@ -8,7 +8,7 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 101 |
+| Markdown documents | 127 |
 | Molecular and neurological foundations | 6 chapters |
 | Biological pathways | 5 chapters |
 | Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
@@ -258,7 +258,7 @@ Neurological initial chapters are delivered; metabolic, cardiovascular, oncology
 
 - [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
 - [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
-- All eight psychiatric and neurodevelopmental catalogs now have expanded initial inventories. The 26 autoimmune and neurological catalogs remain pending; future chapters require explicit verification status.
+- All eight psychiatric and neurodevelopmental catalogs now have expanded initial inventories. The 26 autoimmune and neurological catalogs now have expanded initial inventories; future chapters require explicit verification status.
 
 ### Psychiatric medication catalogs
 
@@ -269,3 +269,36 @@ Neurological initial chapters are delivered; metabolic, cardiovascular, oncology
 - [ptsd](pharmacology/disease-catalogs/ptsd.md)
 - [anxiety](pharmacology/disease-catalogs/anxiety.md)
 - [autism](pharmacology/disease-catalogs/autism.md)
+
+## Repository-wide medication inventory status
+
+All 34 disease chapters now have linked initial medication catalogs (8 psychiatric, 21 autoimmune/immune-mediated, 5 neurological). No catalog has completed individual regulatory label and claim-level guideline reconciliation. Next: normalized individual medication records, safety, identifiers and centralized registry.
+
+### Autoimmune and neurological medication catalogs
+
+- [alopecia areata](pharmacology/disease-catalogs/alopecia-areata.md)
+- [psoriasis](pharmacology/disease-catalogs/psoriasis.md)
+- [vitiligo](pharmacology/disease-catalogs/vitiligo.md)
+- [addison disease](pharmacology/disease-catalogs/addison-disease.md)
+- [graves disease](pharmacology/disease-catalogs/graves-disease.md)
+- [hashimoto thyroiditis](pharmacology/disease-catalogs/hashimoto-thyroiditis.md)
+- [type 1 diabetes](pharmacology/disease-catalogs/type-1-diabetes.md)
+- [autoimmune hepatitis](pharmacology/disease-catalogs/autoimmune-hepatitis.md)
+- [celiac disease](pharmacology/disease-catalogs/celiac-disease.md)
+- [crohn disease](pharmacology/disease-catalogs/crohn-disease.md)
+- [ulcerative colitis](pharmacology/disease-catalogs/ulcerative-colitis.md)
+- [anti nmda receptor encephalitis](pharmacology/disease-catalogs/anti-nmda-receptor-encephalitis.md)
+- [multiple sclerosis](pharmacology/disease-catalogs/multiple-sclerosis.md)
+- [myasthenia gravis](pharmacology/disease-catalogs/myasthenia-gravis.md)
+- [ankylosing spondylitis](pharmacology/disease-catalogs/ankylosing-spondylitis.md)
+- [antiphospholipid syndrome](pharmacology/disease-catalogs/antiphospholipid-syndrome.md)
+- [lupus](pharmacology/disease-catalogs/lupus.md)
+- [psoriatic arthritis](pharmacology/disease-catalogs/psoriatic-arthritis.md)
+- [rheumatoid arthritis](pharmacology/disease-catalogs/rheumatoid-arthritis.md)
+- [sjogren disease](pharmacology/disease-catalogs/sjogren-disease.md)
+- [systemic sclerosis](pharmacology/disease-catalogs/systemic-sclerosis.md)
+- [als](pharmacology/disease-catalogs/als.md)
+- [alzheimer disease](pharmacology/disease-catalogs/alzheimer-disease.md)
+- [epilepsy](pharmacology/disease-catalogs/epilepsy.md)
+- [huntington disease](pharmacology/disease-catalogs/huntington-disease.md)
+- [parkinson disease](pharmacology/disease-catalogs/parkinson-disease.md)
