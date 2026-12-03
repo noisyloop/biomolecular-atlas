@@ -16,3 +16,6 @@ A PGC review supplement summarizes a 2024 anxiety GWAS benchmark of 122,341 case
 - [PGC review supplement, table S1](https://www.pure.ed.ac.uk/ws/portalfiles/portal/530659281/PGC4_Review_Supplement_Mar_27_FINAL_002_.pdf)
 - [Cross-disorder genetic analysis](https://doi.org/10.1038/s41586-025-09820-3)
 - [NIMH anxiety disorders](https://www.nimh.nih.gov/health/topics/anxiety-disorders)
+
+## Medication inventory
+See the [expanded medication catalog](../pharmacology/disease-catalogs/anxiety.md) for disease-specific treatment roles, molecular targets and evidence limitations.
