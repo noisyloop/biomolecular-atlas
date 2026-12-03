@@ -15,3 +15,6 @@ For evidence extraction, distinguish susceptibility variants, autoantigens, biom
 - [Disease overview or classification source](https://www.niams.nih.gov/health-topics/psoriasis)
 - [GWAS Catalog](https://www.ebi.ac.uk/gwas/)
 - [DailyMed](https://dailymed.nlm.nih.gov/)
+
+## Medication inventory
+See the [expanded medication catalog](../../pharmacology/disease-catalogs/psoriasis.md) for treatment roles, molecular mechanisms and verification limitations.
