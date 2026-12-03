@@ -248,6 +248,60 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 
 | CYP4F2 | Pharmacology | Candidate molecular relationship | [Profile](cyp4f2.md) | [HGNC](https://www.genenames.org/tools/search/#!/?query=CYP4F2) |
 
+| TCF7L2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TCF7L2) |
+| PPARG | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PPARG) |
+| KCNJ11 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNJ11) |
+| FTO | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FTO) |
+| MC4R | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MC4R) |
+| LEP | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LEP) |
+| LEPR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LEPR) |
+| POMC | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=POMC) |
+| PCSK1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PCSK1) |
+| LDLR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LDLR) |
+| APOB | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=APOB) |
+| PCSK9 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PCSK9) |
+| LDLRAP1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LDLRAP1) |
+| POLG | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=POLG) |
+| TWNK | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TWNK) |
+| MT-TL1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MT-TL1) |
+| MT-ND1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MT-ND1) |
+| TAZ | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TAZ) |
+| PAH | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PAH) |
+| PTS | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PTS) |
+| QDPR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=QDPR) |
+| AGT | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=AGT) |
+| AGTR1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=AGTR1) |
+| SCNN1B | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SCNN1B) |
+| LPA | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LPA) |
+| HMGCR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HMGCR) |
+| MYH7 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MYH7) |
+| MYBPC3 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MYBPC3) |
+| TTN | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TTN) |
+| LMNA | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LMNA) |
+| TTR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TTR) |
+| KCNQ1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNQ1) |
+| KCNH2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNH2) |
+| SCN5A | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SCN5A) |
+| PITX2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PITX2) |
+| ZFHX3 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ZFHX3) |
+| KCNN3 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNN3) |
+| FBN1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FBN1) |
+| TGFBR1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TGFBR1) |
+| TGFBR2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TGFBR2) |
+| ACTA2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ACTA2) |
+| SMAD3 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SMAD3) |
+| DPP4 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=DPP4) |
+| SLC5A2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLC5A2) |
+| GLP1R | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GLP1R) |
+| GIPR | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GIPR) |
+| NPC1L1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=NPC1L1) |
+| ACLY | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ACLY) |
+| MTTP | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=MTTP) |
+| ANGPTL3 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ANGPTL3) |
+| P2RY12 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=P2RY12) |
+| SLCO1B1 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SLCO1B1) |
+| ABCG2 | Cardiometabolic | Candidate disease or drug relationship; verification pending | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=ABCG2) |
+
 ## Advanced: evidence and prioritization
 Prioritize actionable drug-gene pairs using CPIC, then disorder-specific primary studies, then pathway-only entries. Do not assign an evidence grade without a claim-specific source. HLA alleles are not separate gene symbols. Registry roles are preliminary annotations, not verified variant-level findings. For each future profile record HGNC ID, NCBI Gene ID, versioned transcripts, UniProt accession, variant nomenclature and study-specific evidence.
 
