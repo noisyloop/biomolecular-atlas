@@ -172,6 +172,24 @@ This registry accounts for all genes in the previous additional-gene plan, earli
 | FKBP1A | Drug metabolism and signaling | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FKBP1A) |
 | PPP3CA | Drug metabolism and signaling | Autoimmune module candidate; claim-specific role pending verification | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PPP3CA) |
 
+| APP | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=APP) |
+| PSEN1 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PSEN1) |
+| PSEN2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PSEN2) |
+| APOE | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=APOE) |
+| TREM2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TREM2) |
+| SNCA | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SNCA) |
+| LRRK2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=LRRK2) |
+| PRKN | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PRKN) |
+| PINK1 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=PINK1) |
+| GBA1 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=GBA1) |
+| C9ORF72 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=C9ORF72) |
+| SOD1 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SOD1) |
+| TARDBP | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=TARDBP) |
+| FUS | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=FUS) |
+| SCN1A | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=SCN1A) |
+| KCNQ2 | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=KCNQ2) |
+| HTT | Neurology | Disease genetics candidate; variant-specific evidence required | Registry only | [HGNC](https://www.genenames.org/tools/search/#!/?query=HTT) |
+
 ## Advanced: evidence and prioritization
 Prioritize actionable drug-gene pairs using CPIC, then disorder-specific primary studies, then pathway-only entries. Do not assign an evidence grade without a claim-specific source. HLA alleles are not separate gene symbols. Registry roles are preliminary annotations, not verified variant-level findings. For each future profile record HGNC ID, NCBI Gene ID, versioned transcripts, UniProt accession, variant nomenclature and study-specific evidence.
 
