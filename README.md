@@ -8,15 +8,15 @@ A structured, evidence-based biomedical knowledge base integrating genomics, tra
 
 | Area | Current coverage |
 |---|---|
-| Markdown documents | 32 |
+| Markdown documents | 56 |
 | Molecular and neurological foundations | 6 chapters |
-| Biological pathways | 4 chapters |
-| Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 1 overview |
-| Pharmacology | 2 chapters |
-| Gene registry | 82 genes |
-| Individual gene profiles | 7 starter profiles |
-| Registry-only genes | 75 |
-| Research batches | 1–7 initial content delivered |
+| Biological pathways | 5 chapters |
+| Psychiatric and neurodevelopmental disorders | 8 disorder chapters, 2 integration chapters |
+| Pharmacology | 6 chapters |
+| Gene registry | 86 genes |
+| Individual gene profiles | 19 starter profiles |
+| Registry-only genes | 67 |
+| Research batches | 1–16 initial content delivered |
 | Scientific validation | In progress |
 
 Counts reflect the repository inventory at this update. Registry inclusion is not evidence validation.
@@ -66,7 +66,7 @@ Start with molecular biology, then learn brain signaling, disease genetics, medi
 
 ### 5. Gene atlas
 
-The [complete gene registry](genes/REGISTRY.md) accounts for 82 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
+The [complete gene registry](genes/REGISTRY.md) accounts for 86 genes across neurotransmission, stress regulation, medication metabolism and safety, neuronal signaling, plasticity, circadian rhythms, one-carbon metabolism and neurodevelopment.
 
 | Individual profile | Focus |
 |---|---|
@@ -78,7 +78,7 @@ The [complete gene registry](genes/REGISTRY.md) accounts for 82 genes across neu
 | [CACNA1C](genes/cacna1c.md) | Calcium channels |
 | [GRIN2A](genes/grin2a.md) | NMDA receptor |
 
-The remaining 75 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
+The remaining 67 genes are registry entries awaiting individual profiles and claim-specific evidence verification.
 
 ## Research roadmap
 
@@ -90,15 +90,15 @@ The remaining 75 genes are registry entries awaiting individual profiles and cla
 | 5 | Bipolar disorder, depression and pharmacology | Initial chapters |
 | 6 | Individual gene profiles | 7 starter profiles |
 | 7 | ADHD, OCD, PTSD, anxiety, autism and gene inventory | Initial chapters and registry |
-| 8 | Stimulants, anxiolytics, mood stabilizers and anticonvulsants | Planned |
-| 9 | CYP enzymes, HLA alleles and pharmacogenomics | Planned |
-| 10 | Transcriptomics and versioned RNA accessions | Planned |
-| 11 | Proteomics and molecular binding | Planned |
-| 12 | Variant catalog and HGVS | Planned |
-| 13 | Advanced signaling pathways | Planned |
-| 14 | Clinical evidence and biomarkers | Planned |
-| 15 | Computational genetics | Planned |
-| 16 | Cross-disorder integration and validation | Planned |
+| 8 | Stimulants, anxiolytics, mood stabilizers and anticonvulsants | Initial chapter(s) |
+| 9 | CYP enzymes, HLA alleles and pharmacogenomics | Initial chapter(s) |
+| 10 | Transcriptomics and versioned RNA accessions | Initial chapter(s) |
+| 11 | Proteomics and molecular binding | Initial chapter(s) |
+| 12 | Variant catalog and HGVS | Initial chapter(s) |
+| 13 | Advanced signaling pathways | Initial chapter(s) |
+| 14 | Clinical evidence and biomarkers | Initial chapter(s) |
+| 15 | Computational genetics | Initial chapter(s) |
+| 16 | Cross-disorder integration and validation | Initial chapter(s) |
 
 See [ROADMAP.md](ROADMAP.md) for detailed milestones. Additional psychiatric conditions and autoimmune research remain future work.
 
@@ -109,12 +109,16 @@ biomolecular-atlas/
 ├── README.md
 ├── METHODOLOGY.md
 ├── ROADMAP.md
+├── DATA_DICTIONARY.md
 ├── LICENSE
-├── foundations/    # 6 chapters
-├── pathways/       # 4 chapters
-├── psychiatry/     # 9 chapters
-├── pharmacology/   # 2 chapters
-└── genes/          # Registry + 7 profiles
+├── foundations/
+├── pathways/
+├── psychiatry/
+├── pharmacology/
+├── genes/
+├── genomics/
+├── omics/
+└── clinical/
 ```
 
 ## Research standards and limitations
@@ -139,3 +143,32 @@ Every research batch must update this README and the roadmap before it is consid
 ## Scope and license
 
 Educational research only, not a diagnostic or prescribing tool. Do not upload personal genomic or medical records to this public repository. See [LICENSE](LICENSE); external datasets retain their own terms.
+
+## Batches 8–16: expanded research index
+
+- [DATA_DICTIONARY](DATA_DICTIONARY.md)
+- [clinical/clinical evidence](clinical/clinical-evidence.md)
+- [genes/cyp1a2](genes/cyp1a2.md)
+- [genes/cyp2b6](genes/cyp2b6.md)
+- [genes/cyp2d6](genes/cyp2d6.md)
+- [genes/cyp3a4](genes/cyp3a4.md)
+- [genes/drd3](genes/drd3.md)
+- [genes/gabra1](genes/gabra1.md)
+- [genes/hla a](genes/hla-a.md)
+- [genes/hla b](genes/hla-b.md)
+- [genes/htr1a](genes/htr1a.md)
+- [genes/htr2a](genes/htr2a.md)
+- [genes/slc6a2](genes/slc6a2.md)
+- [genes/slc6a3](genes/slc6a3.md)
+- [genomics/computational genetics](genomics/computational-genetics.md)
+- [genomics/variant catalog](genomics/variant-catalog.md)
+- [omics/proteomics](omics/proteomics.md)
+- [omics/transcriptomics](omics/transcriptomics.md)
+- [pathways/intracellular signaling](pathways/intracellular-signaling.md)
+- [pharmacology/anxiolytics](pharmacology/anxiolytics.md)
+- [pharmacology/mood stabilizers](pharmacology/mood-stabilizers.md)
+- [pharmacology/pharmacogenomics](pharmacology/pharmacogenomics.md)
+- [pharmacology/stimulants](pharmacology/stimulants.md)
+- [psychiatry/cross disorder](psychiatry/cross-disorder.md)
+
+All batches have initial coverage; comprehensive source verification, transcript accession extraction, normalized variants and automated validation remain pending.
