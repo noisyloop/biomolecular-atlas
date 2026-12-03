@@ -76,4 +76,6 @@ Initial coverage delivered: immune fundamentals, innate/adaptive immunity, HLA, 
 
 - [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
 - [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
-- All 33 other existing disease chapters require comprehensive medication catalogs; future chapters must include catalog coverage and explicit verification status.
+- All eight psychiatric and neurodevelopmental catalogs now have expanded initial inventories. The 26 autoimmune and neurological catalogs remain pending; future chapters require explicit verification status.
+
+All eight psychiatric medication inventories are now linked from their disease chapters; individual label audits and normalized drug records remain pending.
