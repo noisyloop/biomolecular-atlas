@@ -46,3 +46,15 @@
 - [x] Registry accounting for all previously planned additional genes (82 total including earlier profiles and new candidates)
 - [ ] Individual profiles and claim-specific evidence verification for registry-only genes
 - [ ] Extract primary GWAS supplements and variant-level statistics
+
+## Batches 8–16 delivery
+
+Initial chapters delivered for pharmacology, pharmacogenomics, transcriptomics, proteomics, variant catalog, intracellular signaling, clinical evidence, computational genetics and cross-disorder integration. See README for links.
+
+- [x] Data dictionary
+- [x] 12 additional priority gene profiles
+- [ ] Independent evidence and identifier audit
+- [ ] Versioned transcript and normalized variant extraction
+- [ ] Remaining registry profiles where justified
+- [ ] Python parser and validation
+- [ ] Additional psychiatric disorders and autoimmune module
