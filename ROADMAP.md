@@ -71,3 +71,9 @@ Initial coverage delivered: immune fundamentals, innate/adaptive immunity, HLA, 
 - [ ] Oncology
 - [ ] Rare genetic diseases
 - [ ] Infectious diseases
+
+## Disease medication coverage
+
+- [Medication catalog standard](pharmacology/CATALOG_STANDARD.md)
+- [Bipolar medication inventory](pharmacology/disease-catalogs/bipolar-disorder.md): expanded draft; label audit pending.
+- All 33 other existing disease chapters require comprehensive medication catalogs; future chapters must include catalog coverage and explicit verification status.
